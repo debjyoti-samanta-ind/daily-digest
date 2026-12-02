@@ -1,28 +1,24 @@
 {
-  "generated_at": "2026-12-01T12:01:21.048955+00:00",
+  "generated_at": "2026-12-02T12:00:53.544716+00:00",
   "sections": [
     {
       "category": "Money Talk",
       "stories": [
         {
-          "headline": "Nvidia's Trillion-Dollar Ascent: The Secret Sauce Revealed",
-          "summary": "Ever wonder how Nvidia went from \"that graphics card company\" to a global titan worth trillions? BBC Business peeled back the curtain, explaining how they became one of the world's most critical tech firms, making money hand over fist. Turns out, chips are the new gold, especially when they're powering AI."
+          "headline": "Warren Buffett, the \"Sage of Omaha,\" passes away at 96",
+          "summary": "The investing world lost its brightest north star with the death of legendary billionaire Warren Buffett. Famous for his plainspoken wisdom, a lifelong love of cherry Coke, and a commitment to giving away his massive fortune, Buffett leaves behind a gaping hole in value investing. Wall Street just lost its last real link to an era of buying great companies and simply holding them forever."
         },
         {
-          "headline": "Thames Water Gets a Last-Ditch Rescue Offer",
-          "summary": "Remember the financially drowning Thames Water? Their lenders just threw them a potential lifeline, offering to write off a hefty 40% of their eye-watering £17 billion debt and inject fresh cash. This is a big deal for a utility company that provides water to millions, trying to avert a government takeover."
+          "headline": "Nvidia CEO Jensen Huang grilled by Congress over chip leaks",
+          "summary": "Nvidia boss Jensen Huang spent a grueling 12 hours testifying on Capitol Hill as lawmakers hammered him over restricted chips allegedly winding up in China. While Huang insisted Nvidia didn't knowingly sell to rule-breakers, Republicans weren't buying it, accusing him of \"willful blindness.\" It’s a messy reminder that geopolitical tech export laws are turning into a high-stakes game of whack-a-mole."
         },
         {
-          "headline": "US Air Traffic Grounded by a Router Spat",
-          "summary": "You know that massive US air traffic stoppage last month? We finally have an answer: L3Harris Technologies, the firm responsible, says it was an \"incompatibility\" between network routers. So, basically, two pieces of equipment decided they weren't talking to each other, and thousands of flights paid the price. Sounds like my Wi-Fi, but with way bigger stakes."
+          "headline": "Major League Baseball goes into a player lockout",
+          "summary": "America's pastime just slammed the brakes on itself after owners and players failed to hammer out a new labor deal. The midnight deadline passed without an agreement, meaning team facilities are closed and free agency is effectively frozen. If you were hoping baseball would spare you the corporate labor drama, think again."
         },
         {
-          "headline": "Lagarde Set to Chair World Economic Forum",
-          "summary": "Christine Lagarde, the sharp-as-a-tack outgoing European Central Bank president, is reportedly poised to become the new chair of the World Economic Forum, the folks behind those high-profile Davos meetings. It's a significant nod to her influence on the global economic stage, basically putting her in charge of the biggest annual networking event for the world's elite."
-        },
-        {
-          "headline": "British Factories Get a Boost from AI and Defence Spending",
-          "summary": "Good news for British manufacturers! A recent survey shows an uptick in activity, largely driven by increased spending on AI and defense. Across the pond, eurozone factories also saw their fastest expansion in four and a half years, suggesting some global industrial gears are starting to grind a bit faster."
+          "headline": "EV sales finally eclipse petrol cars across the European Union",
+          "summary": "For the first time ever, electric vehicles outsold traditional gas-powered cars over a full 12-month period in the EU. Analysts are calling it a massive milestone for clean energy adoption, proving that the shift away from the pump is no longer just a trend—it's rewriting the rules of the automotive market."
         }
       ]
     },
@@ -30,24 +26,16 @@
       "category": "World Lore",
       "stories": [
         {
-          "headline": "Nvidia CEO Faces Congressional Grilling Over Spy Scandal",
-          "summary": "Our favorite chip whisperer, Jensen Huang of Nvidia, is walking a tightrope on Capitol Hill. Lawmakers are seriously worried that an alleged affair he had might have compromised US national security and our lead in the AI race. It’s a wild crossover episode of corporate drama, tech dominance, and spy thrillers – something you definitely didn't see coming."
+          "headline": "China and North Korea roll out the red carpet to cement an alliance",
+          "summary": "Kim Jong Un is currently living it up in Beijing on his first state visit, basking in mutual praise with Xi Jinping as the two neighbors deepen their ties. This isn't just about diplomatic pleasantries; it's a calculated move to solidify a united front against Washington. What most people miss here is how perfectly this plays into Beijing’s playbook: using Pyongyang as a useful geopolitical thorn in the West's side while keeping Kim heavily tethered to China's economic orbit."
         },
         {
-          "headline": "UN Suspects Israel of War Crimes in Lebanon",
-          "summary": "The UN human rights office just dropped a bombshell, stating it has \"reasonable grounds to believe\" that Israel committed war crimes and crimes against humanity in its conduct of the war in Lebanon since March. This isn't just a political accusation; it's a serious potential legal and international relations nightmare."
+          "headline": "The UN finds \"reasonable grounds\" to accuse Israel of war crimes in Lebanon",
+          "summary": "The United Nations human rights office has dropped a heavy finding, stating there are grounds to believe Israel committed crimes against humanity during its military conduct in Lebanon. While official reports often bounce off diplomatic shields without immediate legal fireworks, this shifts the international pressure dial significantly. The missing piece in the public discourse is how this institutional paper trail slowly builds an unshakeable evidentiary wall for future international tribunals."
         },
         {
-          "headline": "Kim Jong Un Makes a State Visit to China",
-          "summary": "In a move that signals a potential shift in regional dynamics, North Korean leader Kim Jong Un has arrived in Beijing for his first state visit to China. For years, China has been North Korea's main buddy and economic pipeline, but recent years saw Kim cozying up to Russia. This visit could be an attempt to reset or re-evaluate those vital relationships. What most people are missing: Any alignment changes between these two nuclear powers could significantly impact global stability."
-        },
-        {
-          "headline": "Spain Takes a Hard Right Turn",
-          "summary": "Snap elections in Spain are sending shockwaves through Europe, as the far-right is now in a position to co-hold national power for the first time since the Franco dictatorship. This isn't just about Spain; it highlights a broader trend of right-wing populism gaining traction across the continent, which could drastically change Spain's foreign policy and its role in the EU."
-        },
-        {
-          "headline": "Canada's Government Hit by Suspected AI Cyberattack",
-          "summary": "Our neighbors to the north just got a chilling wake-up call: the Canadian government detected unauthorized activity in its networks, apparently involving AI tools. They're warning that some public websites might go offline. This isn't your grandma's phishing scam; it's a stark reminder that AI is already being weaponized in the digital battlefield, changing the game for national security."
+          "headline": "Ukraine keeps its war-torn railway system running under Russian fire",
+          "summary": "With the skies over Ukraine permanently closed to commercial aviation, the country's entire transit system relies on trains—trains that Russia has actively targeted with direct attacks over the last year. It’s a harrowing logistical nightmare that everyday Ukrainians navigate just to survive. What people forget is that keeping these steel tracks operational isn't just about moving civilians; it's the literal circulatory system keeping the country's wartime economy and morale alive."
         }
       ]
     },
@@ -55,16 +43,16 @@
       "category": "Back Home",
       "stories": [
         {
-          "headline": "Delimitation Bill Sparks Chocolates, Threats in Parliament",
-          "summary": "India's Parliament is buzzing, and not in a good way. During a special session on the delimitation Bill, SP MP Dimple Yadav accused BJP members of distributing chocolates to secure support. Even wilder, Rahul Gandhi claimed MPs were being threatened, and one Congress MP wasn't allowed to travel to Delhi. Sounds like a high-stakes, sugar-fueled political drama!"
+          "headline": "University of Wollongong launches an Indian campus without the flight",
+          "summary": "The University of Wollongong is officially operating under India’s International Financial Services Centres Authority framework, letting local students earn a recognized Australian degree without leaving the country. It’s a massive win for students looking to dodge steep international travel and living costs while still unlocking global postgraduate opportunities."
         },
         {
-          "headline": "Kerala Hospital Faces Negligence Allegations After Patient's Death",
-          "summary": "A family in Kannur, Kerala, is alleging medical negligence at a local MCH after an elderly woman died. They claim hospital authorities failed to shift her to the Intensive Care Unit in time despite her deteriorating health. It's a heartbreaking story that’s putting a spotlight on healthcare standards and the accountability of medical institutions."
+          "headline": "Hyderabad attempts to reclaim Saroornagar lake from encroachers",
+          "summary": "Local authorities managed a major turnaround by restoring the Saroornagar lake, though aggressive encroachments had already shrunk its full tank level from a massive 150.8 acres down to just 71.2 acres. It’s a stark snapshot of urban sprawl eating away at crucial water bodies across Indian cities. Getting even half the land back is impressive, but it highlights how hard it is to reverse unchecked urban development."
         },
         {
-          "headline": "West Bengal Aims for Big Role in Delimitation Vote",
-          "summary": "As the Lok Sabha gears up for the division on the delimitation bill, Suvendu Adhikari of West Bengal is predicting a significant turnout of over 31 votes from his state. This hints at the strategic importance of regional parties and how states like West Bengal could play a pivotal role in shaping the outcome of this crucial legislation."
+          "headline": "Thanjavur railway station celebrates 165 years on the tracks",
+          "summary": "Way back on December 2, 1861, the Great Southern Railway of India officially kicked off its rail service between Nagapattinam and Thanjavur, cementing the station into history. It's a fun local reminder of just how deep the rail roots run in the country. While bullet trains and modern metros grab the headlines today, these historic hubs quietly kept the nation moving for over a century and a half."
         }
       ]
     },
@@ -72,24 +60,16 @@
       "category": "Tech Tea",
       "stories": [
         {
-          "headline": "Valve Cancels Gaming Event, Blames \"AI Slop\"",
-          "summary": "Here’s a sign of the times: Valve has canceled its upcoming Steam Next Fest for indie games. Why? They’re utterly swamped by a \"substantial increase in games and related content,\" much of which is apparently low-quality \"AI slop.\" This is a huge, flashing red light for the creative industry, showing how AI is already impacting content saturation and quality control."
+          "headline": "Fujifilm's X-T6 introduces white pixels to fix autofocus flaws",
+          "summary": "Fujifilm just dropped the X-T6, packing a 40.2-megapixel sensor that cleverly tosses white pixels into the traditional red-green-blue color filter. Why does that matter? It lets the camera scoop up way more light simultaneously, drastically sharpening autofocus performance. It’s a neat hardware fix for anyone tired of their camera hunting for a subject in tricky lighting."
         },
         {
-          "headline": "Allstate's Tech Outage Drags into Second Week",
-          "summary": "Imagine your entire company's systems going dark for a week... and then a second week. That's what's happening at Allstate, where employees are reportedly turning to Reddit for tech support because the insurer hasn't publicly explained what caused the outage. It’s a sobering reminder of how vulnerable even giant enterprises are to tech failures."
+          "headline": "Congress passes a sweeping energy bill to fast-track power for AI data centers",
+          "summary": "Lawmakers just pushed a massive infrastructure overhaul through the House—expected to be signed by President Trump—designed to fast-track energy projects. The underlying driver isn't just standard grid modernization; it's feeding the insatiable, electricity-guzzling appetite of the AI boom. We are literally redesigning the nation's power grid so your favorite chatbots can keep hallucinating poems at scale."
         },
         {
-          "headline": "Eight Sleep's Update Bricks Older Devices",
-          "summary": "If you have a smart mattress from Eight Sleep, you might want to read this: a recent software update has disabled some of their older devices, turning pricey tech into glorified, albeit comfortable, bricks. The company is offering free replacements, but it's a stark reminder of the \"smart home\" risk – one bad update can turn your cool gadget into e-waste."
-        },
-        {
-          "headline": "Ikea's New Speaker Looks Like a Chrome Sculpture",
-          "summary": "Ikea continues its delightful foray into quirky tech with the new Kulturell Bluetooth speaker. Forget boring black boxes; this one looks like a curvy, shiny chrome sculpture that can stand up or lie down. It's 20 watts of sound wrapped in pure art (or at least, art that fits in your flat-pack furniture aesthetic)."
-        },
-        {
-          "headline": "C++ Needs to Catch Up, and Fast",
-          "summary": "A new article is making waves among developers, arguing that C++—the venerable workhorse of programming languages—is falling behind and desperately needs to evolve. In the fast-moving tech world, even established giants need to innovate or risk becoming irrelevant. It’s a call to action for the backbone of countless systems."
+          "headline": "Itch.io steps up to host an indie game festival after Steam pulls the plug",
+          "summary": "Indie haven Itch.io is stepping into the vacuum left by Valve, announcing its own festival for unreleased games just a day after Steam killed off its February 2027 Next Fest. For indie developers who rely heavily on these digital showcases to find an audience, Itch.io playing hero is a massive lifeline."
         }
       ]
     },
@@ -97,16 +77,12 @@
       "category": "Human Insights",
       "stories": [
         {
-          "headline": "Are Workplaces Just... Cults?",
-          "summary": "Ever feel like your office has its own weird rituals and an almost religious devotion to its \"values\"? An article provocatively argues that every workplace is, in a way, a cult. It's got its figureheads, its unwritten rules, its specific lingo, and an opaque hierarchy that dictates who's in favor. Food for thought next time you're at a \"mandatory fun\" event."
+          "headline": "The universe is a moving target, making cosmic maps nearly impossible",
+          "summary": "If we ever wanted to send a cosmic map to aliens so they could find us, we'd run into an annoying logistical snag: space is constantly moving and evolving. The night sky overhead looks drastically different than it did just a few thousand years ago because stars are constantly living, dying, and drifting. It’s a humbling reminder that our place in the universe isn't pinned to a static GPS coordinate—we're hitching a ride on a wildly shifting carousel."
         },
         {
-          "headline": "Even Amateurs Can Watch the Universe Evolve",
-          "summary": "Here's a perspective shift for you: we often think of the cosmos as unchanging, but an insight from Big Think reminds us that over long enough periods, even amateur observers can see the Universe evolve. It's a beautiful thought, connecting our tiny human timescales to the vast, dynamic dance of the stars and galaxies."
-        },
-        {
-          "headline": "How to Be True to Yourself (Without Getting Martyred)",
-          "summary": "In a world that constantly pressures us to conform, how do you stay authentic? Big Think highlights five books offering guidance on being true to yourself, even when everyone else is pushing you in another direction. It's a timeless struggle, but thankfully, you probably won't face the same fate as Saint Benedict, whose fellow monks tried to kill him for his beliefs."
+          "headline": "We are comparing artificial general intelligence to medieval theology",
+          "summary": "We love to talk about AGI as if it’s some magical, omnipotent deity destined to either save us or smite us. A fascinating philosophical critique points out that our breathless promises of machine intelligence sound an awful lot like medieval theologians debating angels on the head of a pin. It might just be humanity's final, supreme conceit to assume that building a smart machine means we've somehow unlocked the divine secrets of consciousness."
         }
       ]
     },
@@ -114,24 +90,16 @@
       "category": "AI",
       "stories": [
         {
-          "headline": "OpenAI Joins Call to Pace AI Development",
-          "summary": "Just hours after Anthropic laid out specific proposals for reining in AI, OpenAI's Sam Altman and Greg Brockman chimed in, also calling for limits on \"superintelligence.\" While they skipped the government enforcement details, it’s clear that even the biggest players are publicly grappling with the immense power and potential risks of their creations. Everyone’s getting serious about putting guardrails on the AI express train."
+          "headline": "SpaceX and Nvidia plan to launch $19 billion worth of chips into space",
+          "summary": "In a move that sounds straight out of a sci-fi novel, SpaceX and Nvidia are teaming up to build the chip configuration for Elon Musk’s upcoming Starmind constellation. They are planning to fling a staggering $19 billion worth of AI chips into orbit every year. Why? Because processing data natively in space could radically cut down latency for global networks, bypassing terrestrial bottlenecks entirely."
         },
         {
-          "headline": "AI Solves a Historical Mystery, Raises Future Questions",
-          "summary": "OpenAI’s latest model just pulled off a fascinating feat: it identified an obscure French nobleman behind an anonymous 1808 sketchbook. While cool for history buffs, this demonstrates AI’s powerful analytical capabilities. But here’s the rub: if AI can rewrite attribution on historical documents, what does that mean for verifying information, or even for historical truth itself, in the future?"
+          "headline": "Bankrupt Character.AI tries to sell user data for $10M to an anonymous bidder",
+          "summary": "Once valued at over a billion dollars, the collapsed chatbot platform Character.AI is now trying to unload its user data to a mystery buyer for a paltry $10 million. Unsurprisingly, 42 state attorneys general are aggressively trying to block the deal, pointing out that the anonymous buyer won't be legally bound to respect the original privacy policies. It’s a grim reminder that when a hot tech startup goes under, your personal chat logs become the liquidation sale."
         },
         {
-          "headline": "AI Unlocks \"Alien Science\" in Chemistry",
-          "summary": "Prepare to have your mind blown: Google and Molecule.one used AI to discover a commercially relevant chemical reaction. This isn't just a lab quirk; it's a huge step towards \"automated laboratories\" that could revolutionize everything from discovering new drugs to creating advanced materials. We're talking about AI potentially speeding up scientific discovery at an almost unimaginable pace."
-        },
-        {
-          "headline": "Microsoft AI Chief Warns: Stop Developing Uncontrollable AI",
-          "summary": "Mustafa Suleyman, CEO of Microsoft AI, isn’t pulling any punches. He stated that AI companies should stop developing models they can't reliably control. This is a stark warning coming from a leader at one of the world's most influential tech companies, underscoring the serious ethical and safety concerns at the very top of the industry."
-        },
-        {
-          "headline": "Amazon's New Productivity Play: AI Agents",
-          "summary": "Amazon is betting big on AI to spruce up your work life. They're integrating AI agents into their productivity software, allowing them to make edits and leave comments on documents, spreadsheets, and presentations. The goal is to supercharge office efficiency, but it also means AI is creeping further into our daily workflows, making more decisions for us."
+          "headline": "Top AI builders are publicly begging for someone to regulate them",
+          "summary": "In a rare twist for Silicon Valley, leaders from top firms like Anthropic are actively telling lawmakers that they don't trust themselves to control what they're building. Historically, companies fight tooth and nail against market caps and safety limits; here, they are practically begging the government to step in. It’s a flashing red light telling us that even the people engineering cutting-edge AI are genuinely spooked by how fast the technology is outpacing human oversight."
         }
       ]
     }
