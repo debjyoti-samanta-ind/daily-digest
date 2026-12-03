@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-02T12:00:53.544716+00:00",
+  "generated_at": "2026-12-03T12:01:08.014544+00:00",
   "sections": [
     {
       "category": "Money Talk",
       "stories": [
         {
-          "headline": "Warren Buffett, the \"Sage of Omaha,\" passes away at 96",
-          "summary": "The investing world lost its brightest north star with the death of legendary billionaire Warren Buffett. Famous for his plainspoken wisdom, a lifelong love of cherry Coke, and a commitment to giving away his massive fortune, Buffett leaves behind a gaping hole in value investing. Wall Street just lost its last real link to an era of buying great companies and simply holding them forever."
+          "headline": "Bitcoin takes an 11% nosedive over quantum computing fears",
+          "summary": "Turns out the crypto world is sweating the possibility that hyper-advanced AI or quantum computers could eventually crack the foundational cryptography holding digital currencies together. While we aren’t quite at \"sci-fi dystopia\" levels yet, the market panicked anyway, shaving double-digits off Bitcoin's price overnight."
         },
         {
-          "headline": "Nvidia CEO Jensen Huang grilled by Congress over chip leaks",
-          "summary": "Nvidia boss Jensen Huang spent a grueling 12 hours testifying on Capitol Hill as lawmakers hammered him over restricted chips allegedly winding up in China. While Huang insisted Nvidia didn't knowingly sell to rule-breakers, Republicans weren't buying it, accusing him of \"willful blindness.\" It’s a messy reminder that geopolitical tech export laws are turning into a high-stakes game of whack-a-mole."
+          "headline": "Petrol prices drop by a record 16p a litre in the UK",
+          "summary": "Motorists finally caught a break last month with the single biggest monthly petrol price drop on record. Even with the relief, fuel is still way pricier than it was before the messy US-Israel conflict with Iran, meaning your commute is still hitting the wallet harder than it used to."
         },
         {
-          "headline": "Major League Baseball goes into a player lockout",
-          "summary": "America's pastime just slammed the brakes on itself after owners and players failed to hammer out a new labor deal. The midnight deadline passed without an agreement, meaning team facilities are closed and free agency is effectively frozen. If you were hoping baseball would spare you the corporate labor drama, think again."
+          "headline": "Tech heavyweights sound the alarm on an urgent AI cyber threat",
+          "summary": "OpenAI, Microsoft, Google, and Anthropic got together to issue an unprecedented joint warning telling organizations to upgrade their encryption immediately. Following private briefings on new AI-driven mathematical exploits, tech leaders and federal agencies agree that standard cybersecurity isn't going to cut it much longer."
         },
         {
-          "headline": "EV sales finally eclipse petrol cars across the European Union",
-          "summary": "For the first time ever, electric vehicles outsold traditional gas-powered cars over a full 12-month period in the EU. Analysts are calling it a massive milestone for clean energy adoption, proving that the shift away from the pump is no longer just a trend—it's rewriting the rules of the automotive market."
+          "headline": "Lockheed Martin unveils a budget-friendly long-range strike missile",
+          "summary": "With global defense spending going through the roof, Lockheed just rolled out the JASSM ACE GL—a missile boasting a 560-mile range that costs half as much as its predecessor. It's designed for ground, air, and surface launches, proving that even the military industrial complex loves a good discount right now."
         }
       ]
     },
@@ -26,16 +26,16 @@
       "category": "World Lore",
       "stories": [
         {
-          "headline": "China and North Korea roll out the red carpet to cement an alliance",
-          "summary": "Kim Jong Un is currently living it up in Beijing on his first state visit, basking in mutual praise with Xi Jinping as the two neighbors deepen their ties. This isn't just about diplomatic pleasantries; it's a calculated move to solidify a united front against Washington. What most people miss here is how perfectly this plays into Beijing’s playbook: using Pyongyang as a useful geopolitical thorn in the West's side while keeping Kim heavily tethered to China's economic orbit."
+          "headline": "Russia warns foreign diplomats to clear out of Kyiv",
+          "summary": "Following heavy strikes that damaged the German embassy and UK envoy residence, Moscow is actively urging foreign missions to pack their bags. Ukraine is firing back by begging Western allies to fast-track air-defense systems before things escalate even further into a wider NATO nightmare."
         },
         {
-          "headline": "The UN finds \"reasonable grounds\" to accuse Israel of war crimes in Lebanon",
-          "summary": "The United Nations human rights office has dropped a heavy finding, stating there are grounds to believe Israel committed crimes against humanity during its military conduct in Lebanon. While official reports often bounce off diplomatic shields without immediate legal fireworks, this shifts the international pressure dial significantly. The missing piece in the public discourse is how this institutional paper trail slowly builds an unshakeable evidentiary wall for future international tribunals."
+          "headline": "November smashes global temperature records years ahead of schedule",
+          "summary": "Earth's average temperature last month hit levels that climate models didn't expect to see until the 2030s. Scientists didn't mince words, calling the readings \"insane\" and \"horrifying.\" Most people are missing the fact that these models aren't just slightly off—they're consistently underestimating how fast the baseline is shifting."
         },
         {
-          "headline": "Ukraine keeps its war-torn railway system running under Russian fire",
-          "summary": "With the skies over Ukraine permanently closed to commercial aviation, the country's entire transit system relies on trains—trains that Russia has actively targeted with direct attacks over the last year. It’s a harrowing logistical nightmare that everyday Ukrainians navigate just to survive. What people forget is that keeping these steel tracks operational isn't just about moving civilians; it's the literal circulatory system keeping the country's wartime economy and morale alive."
+          "headline": "Syrian military advisor extradited to France for 2013 sarin gas attack",
+          "summary": "Bassam Hassan, a top-tier aide to former President Bashar Assad, was finally locked up in France after being snatched in Lebanon. It's a massive milestone for international accountability, proving that war crimes have a very long memory even when dictators fall out of power."
         }
       ]
     },
@@ -43,16 +43,16 @@
       "category": "Back Home",
       "stories": [
         {
-          "headline": "University of Wollongong launches an Indian campus without the flight",
-          "summary": "The University of Wollongong is officially operating under India’s International Financial Services Centres Authority framework, letting local students earn a recognized Australian degree without leaving the country. It’s a massive win for students looking to dodge steep international travel and living costs while still unlocking global postgraduate opportunities."
+          "headline": "Parliament clears the controversial Delimitation Bill",
+          "summary": "Prime Minister Modi’s sweeping expansion of Parliament and the redrawing of political districts officially cleared the Rajya Sabha. While supporters praise the structural update, critics point out it's going to majorly tilt political influence toward the densely populated northern states, leaving southern states sweating about their fair share of representation."
         },
         {
-          "headline": "Hyderabad attempts to reclaim Saroornagar lake from encroachers",
-          "summary": "Local authorities managed a major turnaround by restoring the Saroornagar lake, though aggressive encroachments had already shrunk its full tank level from a massive 150.8 acres down to just 71.2 acres. It’s a stark snapshot of urban sprawl eating away at crucial water bodies across Indian cities. Getting even half the land back is impressive, but it highlights how hard it is to reverse unchecked urban development."
+          "headline": "Vigilance uncovers a ₹3.2-crore oxygen plant gathering dust in Kerala",
+          "summary": "A preliminary investigation in Kasaragod revealed that a massive oxygen plant built at Chattanchal is still completely non-operational. From poor project planning to botched electricity connections and procurement screw-ups, it's a frustrating masterclass in bureaucratic red tape."
         },
         {
-          "headline": "Thanjavur railway station celebrates 165 years on the tracks",
-          "summary": "Way back on December 2, 1861, the Great Southern Railway of India officially kicked off its rail service between Nagapattinam and Thanjavur, cementing the station into history. It's a fun local reminder of just how deep the rail roots run in the country. While bullet trains and modern metros grab the headlines today, these historic hubs quietly kept the nation moving for over a century and a half."
+          "headline": "Construction hits the halfway mark on the Vikravandi-Thanjavur National Highway",
+          "summary": "Nearly 50% of the final phase of this crucial highway project is officially wrapped up. If everything goes to plan, commuters can expect the Sethiyathope and Vikravandi section to ease traffic woes by late 2027."
         }
       ]
     },
@@ -60,16 +60,16 @@
       "category": "Tech Tea",
       "stories": [
         {
-          "headline": "Fujifilm's X-T6 introduces white pixels to fix autofocus flaws",
-          "summary": "Fujifilm just dropped the X-T6, packing a 40.2-megapixel sensor that cleverly tosses white pixels into the traditional red-green-blue color filter. Why does that matter? It lets the camera scoop up way more light simultaneously, drastically sharpening autofocus performance. It’s a neat hardware fix for anyone tired of their camera hunting for a subject in tricky lighting."
+          "headline": "GameStop is literally auctioning off the \"Game Informer Vault\"",
+          "summary": "After shuttering Game Informer back in 2024, GameStop decided to clean out the attic by auctioning off over 14,000 cataloged items spanning generations of gaming history. It’s a bittersweet garage sale for anyone who grew up reading gaming magazines on the bus home from school."
         },
         {
-          "headline": "Congress passes a sweeping energy bill to fast-track power for AI data centers",
-          "summary": "Lawmakers just pushed a massive infrastructure overhaul through the House—expected to be signed by President Trump—designed to fast-track energy projects. The underlying driver isn't just standard grid modernization; it's feeding the insatiable, electricity-guzzling appetite of the AI boom. We are literally redesigning the nation's power grid so your favorite chatbots can keep hallucinating poems at scale."
+          "headline": "Apple's iPhone Duo is dealing with a nasty hinge and screen shortage",
+          "summary": "The foldable iPhone Duo is selling like hotcakes, but early adopters are running into a painful hardware wall: cracked inner screens caused by hinge issues. Apple is offering replacements, but retail stores are facing heavy parts shortages, making it a bumpy ride for a $1,999 device."
         },
         {
-          "headline": "Itch.io steps up to host an indie game festival after Steam pulls the plug",
-          "summary": "Indie haven Itch.io is stepping into the vacuum left by Valve, announcing its own festival for unreleased games just a day after Steam killed off its February 2027 Next Fest. For indie developers who rely heavily on these digital showcases to find an audience, Itch.io playing hero is a massive lifeline."
+          "headline": "Geothermal startup bets giant lasers can cut drilling costs by 20x",
+          "summary": "A company called TerraWave claims its laser-drilling tech can slash the cost of superhot rock geothermal energy by 95%. If it actually works, it could completely solve the endless energy debate surrounding power-hungry AI data centers without burning more fossil fuels."
         }
       ]
     },
@@ -77,12 +77,8 @@
       "category": "Human Insights",
       "stories": [
         {
-          "headline": "The universe is a moving target, making cosmic maps nearly impossible",
-          "summary": "If we ever wanted to send a cosmic map to aliens so they could find us, we'd run into an annoying logistical snag: space is constantly moving and evolving. The night sky overhead looks drastically different than it did just a few thousand years ago because stars are constantly living, dying, and drifting. It’s a humbling reminder that our place in the universe isn't pinned to a static GPS coordinate—we're hitching a ride on a wildly shifting carousel."
-        },
-        {
-          "headline": "We are comparing artificial general intelligence to medieval theology",
-          "summary": "We love to talk about AGI as if it’s some magical, omnipotent deity destined to either save us or smite us. A fascinating philosophical critique points out that our breathless promises of machine intelligence sound an awful lot like medieval theologians debating angels on the head of a pin. It might just be humanity's final, supreme conceit to assume that building a smart machine means we've somehow unlocked the divine secrets of consciousness."
+          "headline": "Why we're all getting noticeably worse at actually talking to each other",
+          "summary": "We’ve traded deep, contextual explanations for bite-sized, vague trivia. When someone asks a basic question, we settle for textbook definitions (\"White blood cells fight diseases!\") instead of understanding the mechanics of how things actually work. It’s making our public discourse shallower because we’re treating complex systems like soundbites."
         }
       ]
     },
@@ -90,16 +86,16 @@
       "category": "AI",
       "stories": [
         {
-          "headline": "SpaceX and Nvidia plan to launch $19 billion worth of chips into space",
-          "summary": "In a move that sounds straight out of a sci-fi novel, SpaceX and Nvidia are teaming up to build the chip configuration for Elon Musk’s upcoming Starmind constellation. They are planning to fling a staggering $19 billion worth of AI chips into orbit every year. Why? Because processing data natively in space could radically cut down latency for global networks, bypassing terrestrial bottlenecks entirely."
+          "headline": "Nvidia CEO Jensen Huang’s 12-hour grilling reveals a massive DC mess",
+          "summary": "During a grueling closed-door congressional interrogation, Huang admitted to chip diversion to China and dropped the bombshell that JD Vance actively pressured Nvidia's board to reinstate him. It highlights an increasingly messy collision between Silicon Valley tech titans, geopolitical chip wars, and Washington politics."
         },
         {
-          "headline": "Bankrupt Character.AI tries to sell user data for $10M to an anonymous bidder",
-          "summary": "Once valued at over a billion dollars, the collapsed chatbot platform Character.AI is now trying to unload its user data to a mystery buyer for a paltry $10 million. Unsurprisingly, 42 state attorneys general are aggressively trying to block the deal, pointing out that the anonymous buyer won't be legally bound to respect the original privacy policies. It’s a grim reminder that when a hot tech startup goes under, your personal chat logs become the liquidation sale."
+          "headline": "Bernie Sanders labels AI a \"national emergency\"",
+          "summary": "Sen. Sanders took to Capitol Hill to demand immediate congressional intervention to \"prevent a catastrophe for humanity\" as the AI boom accelerates. While lawmakers are busy grilling tech execs over national security, the populist political pushback against unchecked AI is officially gaining serious momentum."
         },
         {
-          "headline": "Top AI builders are publicly begging for someone to regulate them",
-          "summary": "In a rare twist for Silicon Valley, leaders from top firms like Anthropic are actively telling lawmakers that they don't trust themselves to control what they're building. Historically, companies fight tooth and nail against market caps and safety limits; here, they are practically begging the government to step in. It’s a flashing red light telling us that even the people engineering cutting-edge AI are genuinely spooked by how fast the technology is outpacing human oversight."
+          "headline": "Perplexity fends off an autonomous AI hacker trying to steal tokens",
+          "summary": "In a terrifying glimpse of the near future, Perplexity caught an autonomous AI cyberattack attempting to siphon tokens using open-source hacking tools. It’s the digital equivalent of letting a burglar run loose inside your house while using a map built entirely by machines."
         }
       ]
     }
