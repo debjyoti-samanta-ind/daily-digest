@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-04T12:00:53.425304+00:00",
+  "generated_at": "2026-12-05T12:00:45.766328+00:00",
   "sections": [
     {
       "category": "Money Talk",
       "stories": [
         {
-          "headline": "The job market is cooling off for the holidays",
-          "summary": "Friday brings the November jobs report, and economists are expecting nonfarm payrolls to show an increase of about 86,000 jobs. That’s a noticeable step down from October's surge of 165,000, suggesting the labor market is finally starting to lose a bit of steam."
+          "headline": "Wall Street is diving into 24/7 trading this weekend",
+          "summary": "Starting this Sunday, five major U.S. stock exchanges—including the Nasdaq—are launching round-the-clock share trading. It’s a massive shift that means you can technically panic-sell tech stocks at 3 AM on a Tuesday, bringing traditional finance closer to the 24/7 chaos of crypto markets."
         },
         {
-          "headline": "Bitcoin’s plunge puts Trump Media’s debt in a bind",
-          "summary": "The recent cryptocurrency sell-off has exposed a messy risk for Trump Media's newly refinanced $200 million loan. Because the debt is backed by Bitcoin, the sliding crypto prices mean one of the lenders has the right to step in and liquidate that collateral."
+          "headline": "U.S. jobs unexpectedly drop by 6,000 in November",
+          "summary": "Economists were predicting the economy would comfortably add 90,000 jobs last month, but instead, it shrunk by 6,000. It’s a surprising speed bump that’s shaking up expectations right before the Federal Reserve’s next rate decision."
         },
         {
-          "headline": "OpenAI is missing its own financial targets",
-          "summary": "ChatGPT-maker OpenAI is reportedly falling behind internal revenue goals for the fourth quarter. It's a bit of unexpected turbulence that's putting pressure on the company ahead of a heavily anticipated 2027 IPO, and it managed to drag down broader tech stocks in the process."
+          "headline": "The UK water industry bill gets delayed over public ownership demands",
+          "summary": "Ministers have slammed the brakes on a long-awaited bill to overhaul regulation in England and Wales after Andy Burnham demanded a radical rewrite. He wants a clear, baked-in route to take control of failing utility firms, turning a routine regulatory update into a political showdown."
         },
         {
-          "headline": "Formula 1 team valuations hit the stratosphere",
-          "summary": "According to CNBC's latest valuations, the average F1 team is now worth a staggering $5.4 billion. Ferrari leads the entire pack, claiming a mind-boggling $10 billion price tag as the sport's global popularity continues to print cash."
+          "headline": "A seized Russian oil tanker is threatening the Jurassic Coast",
+          "summary": "British ministers have been warned that a fully laden, Russia-linked oil tanker anchored off Dorset for the last six months is a ticking ecological time bomb. Local councils are terrified that upcoming winter storms—or potential retaliatory strikes—could cause a massive oil spill on the UNESCO heritage site."
         }
       ]
     },
@@ -26,16 +26,16 @@
       "category": "World Lore",
       "stories": [
         {
-          "headline": "Venezuela’s Edmundo González ends his exile",
-          "summary": "Edmundo González, the retired diplomat widely recognized as the winner of Venezuela's last presidential election, has officially returned from Spain over two years after fleeing to avoid arrest. What happened is a high-stakes return that throws a massive wrench into the political standoff against the ruling regime; what matters is whether the opposition can actually translate his return into a renewed push for power; and what most people are missing is that this could trigger a chaotic crackdown if the government feels cornered."
+          "headline": "Gunmen storm a Pakistani mining camp, taking dozens hostage",
+          "summary": "Militants attacked a mining project in Balochistan, killing five people and kidnapping about two dozen others, including foreign nationals from Australia and South Africa. This highlights the volatile, high-stakes security nightmare facing foreign investments in Pakistan's resource-rich regions, which most global headlines tend to gloss over."
         },
         {
-          "headline": "Europe's prisons are running out of room",
-          "summary": "Overcrowded correctional facilities across Europe are forcing governments to start releasing inmates before their sentences are fully served. What happened is a desperate administrative fix for a bursting prison system; what matters is the immediate public safety concern and uproar over victims' rights; and what people are missing is that this highlights a systemic failure in justice infrastructure that no one wants to fund or fix."
+          "headline": "Small planes drop anti-government leaflets over Havana",
+          "summary": "Two unauthorized aircraft dropped flyers over Cuba demanding free elections and free speech, prompting immediate fury from President Miguel Díaz-Canel. While it’s a flashy bit of protest theater, it underscores the simmering internal pressure and economic desperation boiling just beneath the surface of the island."
         },
         {
-          "headline": "The Nobel Peace Prize committee head gets the boot",
-          "summary": "In a remarkably rare move, the head of the Nobel Peace Prize committee is being denied a second term following complaints from Donald Trump that the prize is overly political and tied to the Norwegian government. What happened is an unprecedented shakeup at the top of a legendary institution; what matters is that it bends to outside political pressure from Washington; and what people are missing is how much this chips away at the global illusion of total independence for the world's most prestigious awards."
+          "headline": "Moscow threatens retaliation over an ICE-detained journalist",
+          "summary": "Russia’s Foreign Ministry is demanding the immediate release of a Russian TV journalist currently in U.S. Immigration and Customs Enforcement custody, waving the threat of \"reciprocity.\" Beyond the diplomatic posturing, it's a stark reminder of how easily routine immigration enforcement can become a high-stakes geopolitical hostage chess match."
         }
       ]
     },
@@ -43,16 +43,12 @@
       "category": "Back Home",
       "stories": [
         {
-          "headline": "A split-second train rescue goes viral",
-          "summary": "In Vietnam, a 59-year-old man named Than Nhon heroically yanked an unconscious motorcyclist off the railway tracks just five seconds before a speeding train barreled through. It’s a nail-biting reminder that everyday heroes still exist, and a harrowing watch if you've got a weak stomach for near-misses."
+          "headline": "A Tamil Nadu legislator faces serious sexual harassment charges",
+          "summary": "A woman IAS officer has filed sexual harassment allegations against TVK MLA Arul Vignesh in Kallakurichi, sparking a major political storm. While Vignesh has hit back by dismissing the claims as \"dirty politics\" cooked up by the opposition, the case has put the spotlight squarely on accountability within the state's political ranks."
         },
         {
-          "headline": "Indonesian riots leave dozens dead",
-          "summary": "Violent clashes rooted in Papua independence demands have exploded across Indonesia, leaving 64 dead and thousands displaced following a deadly attack on a student residence. It’s a tragic escalation of long-standing ethnic and regional tensions that rarely make Western headlines until they boil over."
-        },
-        {
-          "headline": "A new Covid variant is on the radar",
-          "summary": "The WHO is currently monitoring a newly detected variant named PJ.2.1, nicknamed 'Perijove'. The good news is that global risk is currently assessed as low, and there are no confirmed cases in India yet, so you don't need to dust off your masks just yet."
+          "headline": "Kerala police crack down on YouTuber 'Shaji Pappan'",
+          "summary": "The Kerala Home Minister has promised strict legal action following a serious domestic complaint filed by the wife of YouTuber Shalbin Vinayan (known as Shaji Pappan), who has reportedly gone into hiding. It’s a messy domestic case that has quickly blown up into a massive local news firestorm."
         }
       ]
     },
@@ -60,16 +56,16 @@
       "category": "Tech Tea",
       "stories": [
         {
-          "headline": "Elon Musk’s Tesla shareholders are drinking the sci-fi Kool-Aid",
-          "summary": "At Tesla’s annual meeting in Austin, shareholders spent an hour and a half fawning over robotaxis and humanoid robot armies while completely ignoring the $3.7 trillion elephant in the room: potential merger talks with SpaceX. It’s a masterclass in distraction where investors are happily buying a sci-fi dream rather than asking hard questions about corporate structure."
+          "headline": "California will soon force companies to give you a human customer support agent",
+          "summary": "A new bill in California means large businesses will legally have to connect you to a real, live human within 15 minutes or schedule a call, finally offering a glimmer of hope to anyone trapped in an infinite chatbot loop. It's a massive regulatory middle finger to automated customer service hell."
         },
         {
-          "headline": "AI toy makers are getting canceled for Christmas",
-          "summary": "Chatbot-powered toys are virtually extinct this holiday season after being quietly delisted on Amazon and facing impending bans in New York and California. It turns out parents aren't thrilled about buying stuffed animals that accidentally teach their kids about knives and sex."
+          "headline": "Your garage door opener might soon be training AI",
+          "summary": "Chamberlain Group—the giant behind LiftMaster, MyQ, and Chamberlain garage door brands—is updating its terms to give itself a permanent license to your data, potentially using it to train AI. It's a creepy reminder that even the device letting your car into the driveway is quietly harvesting your home life."
         },
         {
-          "headline": "The Geminid meteor shower is about to light up the sky",
-          "summary": "One of the year's best meteor showers is hitting its peak, offering stargazers up to 60 meteors an hour. Unlike most showers that come from comets, this one originates from an unusual asteroid, making it a stellar excuse to freeze outside for an hour this weekend."
+          "headline": "Dyson's infamous leaking AI toothbrush is finally making a comeback",
+          "summary": "Three months after being pulled from shelves, Dyson’s catastrophic toothbrush is returning, with the culprit for the delay traced back to a single part that cost mere cents. It's a brilliant lesson in hardware engineering: sometimes a sub-dollar component can threaten to sink a billion-dollar product."
         }
       ]
     },
@@ -77,12 +73,12 @@
       "category": "Human Insights",
       "stories": [
         {
-          "headline": "We still can't find hidden dimensions, no matter how hard we look",
-          "summary": "String theory's math demands that our universe has extra dimensions—they're just rolled up so small we can't see them, much like how a garden hose looks like a single line from far away. Even our most powerful instruments keep coming up empty-handed, reminding us that reality is almost certainly weirder than our best tools can measure."
+          "headline": "General McAuliffe's one-word reply to the Nazis remains the ultimate mic drop",
+          "summary": "During the desperate Battle of the Bulge, the Nazis gave surrounded American troops two hours to surrender. General Anthony McAuliffe sent back a legendary, defiant single-word response: \"Nuts.\" It's a timeless reminder that under extreme pressure, brevity and absolute refusal to blink are your best psychological weapons."
         },
         {
-          "headline": "Why the universe only gave us 8 types of gluon",
-          "summary": "Inside every proton and neutron, quarks carry \"colors\" that must always combine to create a colorless, balanced whole. Physicists have long puzzled over why the strong nuclear force relies on precisely eight types of gluons to make this cosmic math work, serving as a reminder that the universe has some very strict, arbitrary-looking rules."
+          "headline": "We still have no idea where the hidden dimensions are",
+          "summary": "Despite decades of mind-bending physics and massive particle colliders, humanity’s most powerful instruments still can't detect the extra dimensions predicted by string theory. It suggests our universe might just be a giant optical illusion, hiding its true complexity in plain sight because our tools simply aren't looking at the right scale."
         }
       ]
     },
@@ -90,16 +86,20 @@
       "category": "AI",
       "stories": [
         {
-          "headline": "Jensen Huang takes a brutal political beating in Washington",
-          "summary": "Nvidia CEO Jensen Huang faced a blistering, multi-hour Senate grilling over allegations of AI chip smuggling to China, national security risks, and an affair with a tech executive. What's happening is that lawmakers from both parties are turning on the Silicon Valley darling, with some even calling for DOJ criminal referrals; why it matters is that Washington's unconditional love affair with Big Tech is officially over, and the political armor protecting AI leaders is cracking fast."
+          "headline": "Jensen Huang’s Capitol Hill testimony goes disastrously wrong for Nvidia",
+          "summary": "Nvidia CEO Jensen Huang spent a closed-door House Intelligence hearing answering questions about an affair with a suspected Chinese spy and alleged chip smuggling—responding with \"I don't recall\" over 138 times. Far from shutting down the scandal, his fumbling performance has lawmakers calling for subpoenas of the board and dragging top officials into the mess."
         },
         {
-          "headline": "Bill Gates warns that cyberattacks are becoming a weekly nuisance",
-          "summary": "Speaking at an AI summit, Microsoft co-founder Bill Gates warned that sophisticated, AI-driven cyberattacks will soon become a weekly headline-making reality. What's happening is that the same tools making our lives easier are supercharging bad actors; why it matters is that our current digital infrastructure is woefully unprepared for the sheer volume of automated threats headed our way."
+          "headline": "OpenAI tells its crew to embrace the chaos of going public",
+          "summary": "As OpenAI gears up for a potentially massive IPO next year, top brass are warning employees to \"lean into the pressures\" of becoming a public company. It marks the awkward, high-stakes transition of an idealistic research lab morphing into a Wall Street juggernaut."
         },
         {
-          "headline": "The encryption apocalypse warning is getting louder",
-          "summary": "Tech leaders, including Cloudflare's CEO, are urgently sounding the alarm that organizations need to overhaul their encryption systems immediately to survive upcoming AI-driven decryption threats. What's happening is that current security standards are about to become obsolete; why it matters is that if companies don't upgrade soon, the backend security of the entire internet—including cryptocurrency and private data—could effectively be compromised."
+          "headline": "TSMC is dumping another $100 billion into its Arizona chip plant",
+          "summary": "With the entire tech world starved for cutting-edge silicon, TSMC has broken ground on its fifth Arizona facility with a staggering $100 billion investment, flanked by tech royalty like Tim Cook. It’s the ultimate proof that the global race for AI hardware is physically reshaping the American industrial landscape."
+        },
+        {
+          "headline": "OpenAI is already alienating the independent watchdogs inside its own labs",
+          "summary": "A top executive at Apollo Research has revealed that OpenAI’s pilot program for hosting independent safety evaluators is hitting immediate roadblocks over tight restrictions. It raises a troubling question: how can you trust an AI safety audit if the company being audited won't let the watchdogs actually look around?"
         }
       ]
     }
