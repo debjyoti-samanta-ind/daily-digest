@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-05T12:00:45.766328+00:00",
+  "generated_at": "2026-12-06T12:00:46.764147+00:00",
   "sections": [
     {
       "category": "Money Talk",
       "stories": [
         {
-          "headline": "Wall Street is diving into 24/7 trading this weekend",
-          "summary": "Starting this Sunday, five major U.S. stock exchanges—including the Nasdaq—are launching round-the-clock share trading. It’s a massive shift that means you can technically panic-sell tech stocks at 3 AM on a Tuesday, bringing traditional finance closer to the 24/7 chaos of crypto markets."
+          "headline": "Jensen Huang’s memory goes completely blank in Washington",
+          "summary": "Nvidia CEO Jensen Huang recently testified before House lawmakers in a closed hearing and managed to say \"I do not recall\" 138 times alongside \"I don't know\" over 120 times. The staggering memory lapse has triggered a late SEC filing where Nvidia even cited a problem with the \"tone at the top.\" To make matters worse for the tech icon, his usual championing of open-source AI is now leaving developers deeply nervous about where the community goes from here."
         },
         {
-          "headline": "U.S. jobs unexpectedly drop by 6,000 in November",
-          "summary": "Economists were predicting the economy would comfortably add 90,000 jobs last month, but instead, it shrunk by 6,000. It’s a surprising speed bump that’s shaking up expectations right before the Federal Reserve’s next rate decision."
+          "headline": "Etsy sellers stage a pre-Christmas boycott over AI training rules",
+          "summary": "Just as the critical holiday shopping season kicked off, a bunch of artists and makers slammed their Etsy shops shut in protest. They are furious over a new policy allowing the platform to feed their creative content into AI training models without meaningful opt-outs. Missing out on December sales hurts, but for these small businesses, letting algorithms feast on their work is the final straw."
         },
         {
-          "headline": "The UK water industry bill gets delayed over public ownership demands",
-          "summary": "Ministers have slammed the brakes on a long-awaited bill to overhaul regulation in England and Wales after Andy Burnham demanded a radical rewrite. He wants a clear, baked-in route to take control of failing utility firms, turning a routine regulatory update into a political showdown."
+          "headline": "Automakers in Europe are scrambling as Chinese rivals move in",
+          "summary": "Europe's car industry is facing an existential crisis as Chinese EV makers ramp up production and start manufacturing right inside Europe to dodge tariffs. Ford just announced it's ending German production after a century, and the rest of the sector is frantically cutting costs to survive. It turns out competing with a tidal wave of cheaper, highly efficient competition is easier said than done."
         },
         {
-          "headline": "A seized Russian oil tanker is threatening the Jurassic Coast",
-          "summary": "British ministers have been warned that a fully laden, Russia-linked oil tanker anchored off Dorset for the last six months is a ticking ecological time bomb. Local councils are terrified that upcoming winter storms—or potential retaliatory strikes—could cause a massive oil spill on the UNESCO heritage site."
+          "headline": "Fortnum & Mason stays the course on corporate diversity",
+          "summary": "While plenty of other companies hastily scrapped their diversity initiatives following Donald Trump's election, high-end British retailer Fortnum & Mason is doubling down. CEO Tom Athron admitted he was genuinely shocked by how quickly corporate America folded on inclusivity. Fortnum's is launching a new taskforce to prove that doing the right thing isn't just a political trend."
         }
       ]
     },
@@ -26,16 +26,16 @@
       "category": "World Lore",
       "stories": [
         {
-          "headline": "Gunmen storm a Pakistani mining camp, taking dozens hostage",
-          "summary": "Militants attacked a mining project in Balochistan, killing five people and kidnapping about two dozen others, including foreign nationals from Australia and South Africa. This highlights the volatile, high-stakes security nightmare facing foreign investments in Pakistan's resource-rich regions, which most global headlines tend to gloss over."
+          "headline": "Tragic mining camp attack rocks Balochistan",
+          "summary": "Militants launched a brutal raid on a mining camp in Pakistan's Balochistan province, killing eight people—including an Australian and two South Africans—and holding dozens hostage. Canadian mining firm Barrick has rightfully suspended operations at the site. Beyond the immediate tragedy, this highlights the extreme security risks foreign companies face when operating in resource-rich, volatile regions."
         },
         {
-          "headline": "Small planes drop anti-government leaflets over Havana",
-          "summary": "Two unauthorized aircraft dropped flyers over Cuba demanding free elections and free speech, prompting immediate fury from President Miguel Díaz-Canel. While it’s a flashy bit of protest theater, it underscores the simmering internal pressure and economic desperation boiling just beneath the surface of the island."
+          "headline": "Gambia's president looks poised for a third term",
+          "summary": "Incumbent Adama Barrow is heavily favored to win another election in Gambia despite voters growing increasingly frustrated with stubborn inflation and unreliable electricity. While democracy is ticking along on paper, the underlying reality is that people are mostly voting out of habit or lack of viable alternatives while basic infrastructure crumbles."
         },
         {
-          "headline": "Moscow threatens retaliation over an ICE-detained journalist",
-          "summary": "Russia’s Foreign Ministry is demanding the immediate release of a Russian TV journalist currently in U.S. Immigration and Customs Enforcement custody, waving the threat of \"reciprocity.\" Beyond the diplomatic posturing, it's a stark reminder of how easily routine immigration enforcement can become a high-stakes geopolitical hostage chess match."
+          "headline": "An Armenia equality law leaves the queer community skeptical",
+          "summary": "Armenia is drafting a brand-new equality law that explicitly includes sexual orientation for the very first time, a move Prime Minister Pashinyan claims will help curb EU asylum claims. However, queer Armenians aren't celebrating just yet, warning that without actual enforcement and cultural backing, the law is little more than a PR stunt for international audiences."
         }
       ]
     },
@@ -43,12 +43,16 @@
       "category": "Back Home",
       "stories": [
         {
-          "headline": "A Tamil Nadu legislator faces serious sexual harassment charges",
-          "summary": "A woman IAS officer has filed sexual harassment allegations against TVK MLA Arul Vignesh in Kallakurichi, sparking a major political storm. While Vignesh has hit back by dismissing the claims as \"dirty politics\" cooked up by the opposition, the case has put the spotlight squarely on accountability within the state's political ranks."
+          "headline": "An old corruption inquiry circles India's Chief Election Commissioner",
+          "summary": "The Delhi Police Crime Branch is stepping up to record statements in a 20-year-old anti-corruption inquiry involving Chief Election Commissioner Gyanesh Kumar. The allegations stem back to his time as the Public Works Department Secretary, and this new police probe will run parallel to an ongoing vigilance inquiry."
         },
         {
-          "headline": "Kerala police crack down on YouTuber 'Shaji Pappan'",
-          "summary": "The Kerala Home Minister has promised strict legal action following a serious domestic complaint filed by the wife of YouTuber Shalbin Vinayan (known as Shaji Pappan), who has reportedly gone into hiding. It’s a messy domestic case that has quickly blown up into a massive local news firestorm."
+          "headline": "Tamil Nadu expands protected paths for gentle giants",
+          "summary": "The Tamil Nadu government is notifying two additional elephant corridors to safeguard migratory paths and reduce man-animal conflicts. Following three corridors established earlier this year, this ongoing effort is crucial for giving wandering herds safe passage through increasingly fragmented landscapes."
+        },
+        {
+          "headline": "Kashmir’s iconic walnut industry is fighting for survival",
+          "summary": "Generations of Kashmiri families have relied on the walnut harvest, but the local industry is currently taking a severe beating. Farmers are caught in a brutal squeeze between the impacts of climate change, cheap agricultural imports, and terribly weak infrastructure, leading to urgent pleas for government intervention before the trade collapses."
         }
       ]
     },
@@ -56,16 +60,16 @@
       "category": "Tech Tea",
       "stories": [
         {
-          "headline": "California will soon force companies to give you a human customer support agent",
-          "summary": "A new bill in California means large businesses will legally have to connect you to a real, live human within 15 minutes or schedule a call, finally offering a glimmer of hope to anyone trapped in an infinite chatbot loop. It's a massive regulatory middle finger to automated customer service hell."
+          "headline": "Intel finally admits to an unfixable CPU flaw",
+          "summary": "Intel has officially confirmed a persistent Hyper-Threading vulnerability buried deep inside several generations of its processors, including Alder, Raptor, and Meteor Lake chips. Because the flaw is baked right into the hardware architecture, there's no clean software patch coming to save the day—leaving a lot of tech enthusiasts annoyed."
         },
         {
-          "headline": "Your garage door opener might soon be training AI",
-          "summary": "Chamberlain Group—the giant behind LiftMaster, MyQ, and Chamberlain garage door brands—is updating its terms to give itself a permanent license to your data, potentially using it to train AI. It's a creepy reminder that even the device letting your car into the driveway is quietly harvesting your home life."
+          "headline": "OpenSSH adds native support for futuristic cryptography",
+          "summary": "OpenSSH has officially baked support for composite ML-DSA 87 and ECDSA p384 into its codebase. In plain English, the internet's most trusted secure-login tool is proactively upgrading its security armor to withstand the looming threat of future quantum computers trying to crack our data."
         },
         {
-          "headline": "Dyson's infamous leaking AI toothbrush is finally making a comeback",
-          "summary": "Three months after being pulled from shelves, Dyson’s catastrophic toothbrush is returning, with the culprit for the delay traced back to a single part that cost mere cents. It's a brilliant lesson in hardware engineering: sometimes a sub-dollar component can threaten to sink a billion-dollar product."
+          "headline": "A tiny $75 ring puts AI agents on your finger",
+          "summary": "A company called Pebble has launched the Index 01, a $75 smart ring designed to handle quick notes, reminders, and basic AI tasks without needing your smartphone. It’s a refreshingly affordable entry point into wearable tech for people who want a digital assistant handy without wearing a bulky smartwatch."
         }
       ]
     },
@@ -73,12 +77,12 @@
       "category": "Human Insights",
       "stories": [
         {
-          "headline": "General McAuliffe's one-word reply to the Nazis remains the ultimate mic drop",
-          "summary": "During the desperate Battle of the Bulge, the Nazis gave surrounded American troops two hours to surrender. General Anthony McAuliffe sent back a legendary, defiant single-word response: \"Nuts.\" It's a timeless reminder that under extreme pressure, brevity and absolute refusal to blink are your best psychological weapons."
+          "headline": "The historical power of a single, ice-cold word",
+          "summary": "During the Battle of the Bulge, the Nazis surrounded an outnumbered American garrison at Bastogne and demanded their surrender within two hours. General Anthony McAuliffe replied with a legendary, one-word message: \"Nuts.\" It’s a masterclass in psychological defiance, proving that when you're backed against a wall, humor and unwavering resolve can rattle even the most intimidating enemy."
         },
         {
-          "headline": "We still have no idea where the hidden dimensions are",
-          "summary": "Despite decades of mind-bending physics and massive particle colliders, humanity’s most powerful instruments still can't detect the extra dimensions predicted by string theory. It suggests our universe might just be a giant optical illusion, hiding its true complexity in plain sight because our tools simply aren't looking at the right scale."
+          "headline": "Why your life's script was written before you arrived",
+          "summary": "We spend so much of our lives trying to steer the wheel, but the uncomfortable truth is that the starting line was entirely out of our hands. You didn't choose your parents, your genetic code, your hometown, or the historical era you dropped into. Accepting that lack of foundational control isn't an excuse to give up—it’s the first step toward figuring out how to play the specific hand you were dealt."
         }
       ]
     },
@@ -86,20 +90,16 @@
       "category": "AI",
       "stories": [
         {
-          "headline": "Jensen Huang’s Capitol Hill testimony goes disastrously wrong for Nvidia",
-          "summary": "Nvidia CEO Jensen Huang spent a closed-door House Intelligence hearing answering questions about an affair with a suspected Chinese spy and alleged chip smuggling—responding with \"I don't recall\" over 138 times. Far from shutting down the scandal, his fumbling performance has lawmakers calling for subpoenas of the board and dragging top officials into the mess."
+          "headline": "OpenAI and Anthropic scramble to calm fears over internet encryption",
+          "summary": "AI giants OpenAI and Anthropic issued a joint statement revealing they independently discovered mathematical weaknesses in the cryptography that keeps the internet secure. While federal security agencies initially panicked, the labs insist the flaws aren't an immediate threat and were quickly disclosed. The whole episode mostly proved that \"vagueposting\" about complex math will always send the internet into an unnecessary tailspin."
         },
         {
-          "headline": "OpenAI tells its crew to embrace the chaos of going public",
-          "summary": "As OpenAI gears up for a potentially massive IPO next year, top brass are warning employees to \"lean into the pressures\" of becoming a public company. It marks the awkward, high-stakes transition of an idealistic research lab morphing into a Wall Street juggernaut."
+          "headline": "YouTube decides to demonetize 'fully AI' music tracks",
+          "summary": "YouTube is updating its payout rules to cut off fully AI-generated tracks from its creator subscription revenue pool. While the platform stopped short of entirely deleting or banning AI music, it’s drawing a clear financial boundary: human creators get the ad and subscription cash, while prompt-jockeys will have to find another monetization model."
         },
         {
-          "headline": "TSMC is dumping another $100 billion into its Arizona chip plant",
-          "summary": "With the entire tech world starved for cutting-edge silicon, TSMC has broken ground on its fifth Arizona facility with a staggering $100 billion investment, flanked by tech royalty like Tim Cook. It’s the ultimate proof that the global race for AI hardware is physically reshaping the American industrial landscape."
-        },
-        {
-          "headline": "OpenAI is already alienating the independent watchdogs inside its own labs",
-          "summary": "A top executive at Apollo Research has revealed that OpenAI’s pilot program for hosting independent safety evaluators is hitting immediate roadblocks over tight restrictions. It raises a troubling question: how can you trust an AI safety audit if the company being audited won't let the watchdogs actually look around?"
+          "headline": "China tests a mysterious, unprecedented space weapon",
+          "summary": "U.S. officials have confirmed that China recently tested a brand-new kind of space weapon that the United States currently has no equivalent for. While details are tightly guarded, it’s a stark reminder that the geopolitical arms race is quietly expanding into orbit."
         }
       ]
     }
