@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-06T12:00:46.764147+00:00",
+  "generated_at": "2026-12-07T12:00:48.756100+00:00",
   "sections": [
     {
       "category": "Money Talk",
       "stories": [
         {
-          "headline": "Jensen Huang’s memory goes completely blank in Washington",
-          "summary": "Nvidia CEO Jensen Huang recently testified before House lawmakers in a closed hearing and managed to say \"I do not recall\" 138 times alongside \"I don't know\" over 120 times. The staggering memory lapse has triggered a late SEC filing where Nvidia even cited a problem with the \"tone at the top.\" To make matters worse for the tech icon, his usual championing of open-source AI is now leaving developers deeply nervous about where the community goes from here."
+          "headline": "Eli Lilly’s next-gen weight loss drug crushes Zepbound in trial",
+          "summary": "Pharmaceutical giant Eli Lilly is back at it, announcing that its new drug *retatrutide* has beaten Zepbound in a direct late-stage trial for weight loss. They're planning to take it to the FDA for approval in early 2027, which means the booming weight-loss pharmaceutical arms race is nowhere near finished."
         },
         {
-          "headline": "Etsy sellers stage a pre-Christmas boycott over AI training rules",
-          "summary": "Just as the critical holiday shopping season kicked off, a bunch of artists and makers slammed their Etsy shops shut in protest. They are furious over a new policy allowing the platform to feed their creative content into AI training models without meaningful opt-outs. Missing out on December sales hurts, but for these small businesses, letting algorithms feast on their work is the final straw."
+          "headline": "Jeff Bezos’s Blue Origin clears $140 billion valuation milestone",
+          "summary": "For years, Jeff Bezos funded his space obsession almost entirely by selling off his personal Amazon stock. Now, Blue Origin has officially closed its very first outside funding round, valuing the private space company at a cool $140 billion."
         },
         {
-          "headline": "Automakers in Europe are scrambling as Chinese rivals move in",
-          "summary": "Europe's car industry is facing an existential crisis as Chinese EV makers ramp up production and start manufacturing right inside Europe to dodge tariffs. Ford just announced it's ending German production after a century, and the rest of the sector is frantically cutting costs to survive. It turns out competing with a tidal wave of cheaper, highly efficient competition is easier said than done."
+          "headline": "Wall Street kicks off a wild new 23-hour trading day",
+          "summary": "Investors in Asian financial hubs can now trade U.S. shares much more easily during their own daytime hours thanks to a brand-new 23-hour-a-day Wall Street trading window. While it's a win for global convenience, it's already causing some choppy overnight price action for heavyweights like Nvidia."
         },
         {
-          "headline": "Fortnum & Mason stays the course on corporate diversity",
-          "summary": "While plenty of other companies hastily scrapped their diversity initiatives following Donald Trump's election, high-end British retailer Fortnum & Mason is doubling down. CEO Tom Athron admitted he was genuinely shocked by how quickly corporate America folded on inclusivity. Fortnum's is launching a new taskforce to prove that doing the right thing isn't just a political trend."
+          "headline": "Budget airlines warn ticket prices are heading upward",
+          "summary": "If you love cheap flights, enjoy them while they last. Airlines across the board are struggling with a deep, sustained spike in fuel costs sparked by the ongoing Middle East conflict, and industry insiders are warning that if a few more budget carriers go under, ticket prices are going to surge."
         }
       ]
     },
@@ -26,16 +26,20 @@
       "category": "World Lore",
       "stories": [
         {
-          "headline": "Tragic mining camp attack rocks Balochistan",
-          "summary": "Militants launched a brutal raid on a mining camp in Pakistan's Balochistan province, killing eight people—including an Australian and two South Africans—and holding dozens hostage. Canadian mining firm Barrick has rightfully suspended operations at the site. Beyond the immediate tragedy, this highlights the extreme security risks foreign companies face when operating in resource-rich, volatile regions."
+          "headline": "Gadi Eisenkot is set to become Israel's next prime minister",
+          "summary": "Israeli opposition leader Gadi Eisenkot has officially locked down enough support to form a coalition government and is heading toward a Knesset vote to become the country's 15th prime minister. What most people are missing here is how this abruptly upends the current political calculus, landing right as international pressure mounts to settle post-conflict governance in the region."
         },
         {
-          "headline": "Gambia's president looks poised for a third term",
-          "summary": "Incumbent Adama Barrow is heavily favored to win another election in Gambia despite voters growing increasingly frustrated with stubborn inflation and unreliable electricity. While democracy is ticking along on paper, the underlying reality is that people are mostly voting out of habit or lack of viable alternatives while basic infrastructure crumbles."
+          "headline": "Houthi drone strikes hit a high-profile skyscraper in Riyadh",
+          "summary": "A skyscraper right in the heart of Saudi Arabia's capital was struck by a drone launched by Iran-backed Houthi rebels out of Yemen. This isn't just another regional skirmish; it's a severe escalation that widens the theater of the broader Iran war and turns the heat up on regional economic hubs."
         },
         {
-          "headline": "An Armenia equality law leaves the queer community skeptical",
-          "summary": "Armenia is drafting a brand-new equality law that explicitly includes sexual orientation for the very first time, a move Prime Minister Pashinyan claims will help curb EU asylum claims. However, queer Armenians aren't celebrating just yet, warning that without actual enforcement and cultural backing, the law is little more than a PR stunt for international audiences."
+          "headline": "Two years after Assad’s ouster, Syria's minorities live in fear",
+          "summary": "Syria is marking two years since the brutal Assad regime collapsed, and while the new leadership is pulling in international reconstruction aid, life on the ground is terrifying for minority groups along the coast. The big picture here is that a fallen dictator doesn't automatically equal a safe, pluralistic democracy—reconciliation is moving at a snail's pace while old wounds bleed out."
+        },
+        {
+          "headline": "An Israeli strike takes out a top Hamas military chief in Gaza",
+          "summary": "An airstrike in Gaza has eliminated a key Hamas military leader, hitting just as the Trump administration’s newly minted \"Board of Peace\" tries to push through a framework for Hamas to disarm and Israeli forces to pull back. It’s a classic high-stakes gamble: swinging a heavy military hammer while simultaneously trying to broker a fragile diplomatic exit."
         }
       ]
     },
@@ -43,16 +47,16 @@
       "category": "Back Home",
       "stories": [
         {
-          "headline": "An old corruption inquiry circles India's Chief Election Commissioner",
-          "summary": "The Delhi Police Crime Branch is stepping up to record statements in a 20-year-old anti-corruption inquiry involving Chief Election Commissioner Gyanesh Kumar. The allegations stem back to his time as the Public Works Department Secretary, and this new police probe will run parallel to an ongoing vigilance inquiry."
+          "headline": "Invest Telangana Global Summit kicks off with a massive ₹1.35 lakh crore opening",
+          "summary": "Hyderabad is currently hosting the Invest Telangana Global Summit, and it opened with a literal bang—pulling in ₹1.35 lakh crore in investment proposals right out of the gate. The heavy hitters include the Adani Group pledging ₹1,000 crore for data centers over five years, signaling serious economic momentum for the region."
         },
         {
-          "headline": "Tamil Nadu expands protected paths for gentle giants",
-          "summary": "The Tamil Nadu government is notifying two additional elephant corridors to safeguard migratory paths and reduce man-animal conflicts. Following three corridors established earlier this year, this ongoing effort is crucial for giving wandering herds safe passage through increasingly fragmented landscapes."
+          "headline": "Madras High Court cracks down on North Chennai street cooking",
+          "summary": "The Madras High Court has hauled off and ordered the city police to aggressively crack down on illegal roadside encroachments in North Chennai. The immediate trigger? Restaurants in Mannady were caught cooking biriyani and other street eats directly on the public roads, turning pedestrian walkways into commercial kitchens."
         },
         {
-          "headline": "Kashmir’s iconic walnut industry is fighting for survival",
-          "summary": "Generations of Kashmiri families have relied on the walnut harvest, but the local industry is currently taking a severe beating. Farmers are caught in a brutal squeeze between the impacts of climate change, cheap agricultural imports, and terribly weak infrastructure, leading to urgent pleas for government intervention before the trade collapses."
+          "headline": "Crime Branch opens parallel inquiry against CEC Gyanesh Kumar",
+          "summary": "A 20-year-old corruption allegation against Chief Election Commissioner Gyanesh Kumar is getting a fresh look. The Crime Branch is stepping in to record statements from the original complainant, running a parallel probe alongside the ongoing Vigilance and Anti-Corruption Bureau investigation into Kumar's past stint as the state’s Public Works Department Secretary."
         }
       ]
     },
@@ -60,16 +64,16 @@
       "category": "Tech Tea",
       "stories": [
         {
-          "headline": "Intel finally admits to an unfixable CPU flaw",
-          "summary": "Intel has officially confirmed a persistent Hyper-Threading vulnerability buried deep inside several generations of its processors, including Alder, Raptor, and Meteor Lake chips. Because the flaw is baked right into the hardware architecture, there's no clean software patch coming to save the day—leaving a lot of tech enthusiasts annoyed."
+          "headline": "The uncredited father of the compact disc passes away",
+          "summary": "James T. Russell, the man who practically invented the entire concept of the CD back in 1964 by using a beam of light to read digital audio and pioneering error-correction code, has died. While streaming rules the world today, every time you listen to crisp digital audio, you're standing on ground he cleared decades ago."
         },
         {
-          "headline": "OpenSSH adds native support for futuristic cryptography",
-          "summary": "OpenSSH has officially baked support for composite ML-DSA 87 and ECDSA p384 into its codebase. In plain English, the internet's most trusted secure-login tool is proactively upgrading its security armor to withstand the looming threat of future quantum computers trying to crack our data."
+          "headline": "Astronomers drop the most detailed 3D map of the Milky Way ever made",
+          "summary": "Using a mind-boggling 1.5 trillion individual observations, scientists have published an unprecedented, crystal-clear 3D map of our home galaxy. It’s a massive data dump that casually spots millions of new stars, dozens of black holes, and thousands of brand-new exoplanets."
         },
         {
-          "headline": "A tiny $75 ring puts AI agents on your finger",
-          "summary": "A company called Pebble has launched the Index 01, a $75 smart ring designed to handle quick notes, reminders, and basic AI tasks without needing your smartphone. It’s a refreshingly affordable entry point into wearable tech for people who want a digital assistant handy without wearing a bulky smartwatch."
+          "headline": "TeamViewer hit with a critical RCE security exploit",
+          "summary": "If you use remote-access software like TeamViewer to help your parents fix their Wi-Fi, pay attention: a dangerous Remote Code Execution (RCE) vulnerability has dropped. Security researchers are urging everyone to patch their systems immediately before bad actors exploit the flaw."
         }
       ]
     },
@@ -77,12 +81,12 @@
       "category": "Human Insights",
       "stories": [
         {
-          "headline": "The historical power of a single, ice-cold word",
-          "summary": "During the Battle of the Bulge, the Nazis surrounded an outnumbered American garrison at Bastogne and demanded their surrender within two hours. General Anthony McAuliffe replied with a legendary, one-word message: \"Nuts.\" It’s a masterclass in psychological defiance, proving that when you're backed against a wall, humor and unwavering resolve can rattle even the most intimidating enemy."
+          "headline": "How to be happy twice by simply rereading old, joyful messages",
+          "summary": "Feel like you're in a bit of a rut? Try doing something a bit sentimental: go back and reread old text messages that genuinely made you smile. Behavioral insights show that reliving positive text threads actually triggers a double-dip of happiness, acting as a quick, free emotional reset when you're feeling down."
         },
         {
-          "headline": "Why your life's script was written before you arrived",
-          "summary": "We spend so much of our lives trying to steer the wheel, but the uncomfortable truth is that the starting line was entirely out of our hands. You didn't choose your parents, your genetic code, your hometown, or the historical era you dropped into. Accepting that lack of foundational control isn't an excuse to give up—it’s the first step toward figuring out how to play the specific hand you were dealt."
+          "headline": "The incredible story of General McAuliffe’s one-word reply to the Nazis",
+          "summary": "During the desperate freezing hell of the Battle of the Bulge, the German army surrounded the American 101st Airborne at Bastogne and demanded their surrender within two hours. General Anthony McAuliffe didn’t write a manifest or panic; he sent back a legendary, ice-cold reply consisting of a single, definitive word: *\"Nuts.\"* It remains a masterclass in psychological defiance under extreme pressure."
         }
       ]
     },
@@ -90,16 +94,16 @@
       "category": "AI",
       "stories": [
         {
-          "headline": "OpenAI and Anthropic scramble to calm fears over internet encryption",
-          "summary": "AI giants OpenAI and Anthropic issued a joint statement revealing they independently discovered mathematical weaknesses in the cryptography that keeps the internet secure. While federal security agencies initially panicked, the labs insist the flaws aren't an immediate threat and were quickly disclosed. The whole episode mostly proved that \"vagueposting\" about complex math will always send the internet into an unnecessary tailspin."
+          "headline": "Vibe-coding startup Anything shuts down its AI app builder",
+          "summary": "Just a year after hitting a flashy $100 million valuation, AI-powered app-building startup *Anything* has completely shut down its operations. It’s a sharp reality check for the red-hot \"vibe-coding\" trend, with the company essentially telling its stranded customers to pack up their bags and migrate to rival platform Replit."
         },
         {
-          "headline": "YouTube decides to demonetize 'fully AI' music tracks",
-          "summary": "YouTube is updating its payout rules to cut off fully AI-generated tracks from its creator subscription revenue pool. While the platform stopped short of entirely deleting or banning AI music, it’s drawing a clear financial boundary: human creators get the ad and subscription cash, while prompt-jockeys will have to find another monetization model."
+          "headline": "Apple is reportedly weighing a dedicated App Store just for AI agents",
+          "summary": "Word from the rumor mill is that Apple isn't just working to upgrade Siri into a fully agentic chatbot—they are actually considering building a dedicated section of the App Store exclusively for third-party AI agents. It matters because it could create a brand-new economic walled garden for how we interact with software, shifting us from tapping apps to dispatching autonomous AI minions."
         },
         {
-          "headline": "China tests a mysterious, unprecedented space weapon",
-          "summary": "U.S. officials have confirmed that China recently tested a brand-new kind of space weapon that the United States currently has no equivalent for. While details are tightly guarded, it’s a stark reminder that the geopolitical arms race is quietly expanding into orbit."
+          "headline": "Pangram CEO admits his own AI detection tool is not infallible",
+          "summary": "Even the people building AI-detection software are telling everyone to calm down. Pangram CEO Max Spero came out publicly to warn that treating his company's detector as \"infallible\" is a massive mistake, acknowledging that as generative models get scarily good, the cat-and-mouse game of spotting AI-written text is getting increasingly messy."
         }
       ]
     }
