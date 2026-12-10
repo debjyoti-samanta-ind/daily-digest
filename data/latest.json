@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-09T12:01:30.388288+00:00",
+  "generated_at": "2026-12-10T12:01:01.879861+00:00",
   "sections": [
     {
       "category": "Money Talk",
       "stories": [
         {
-          "headline": "Trump's aide tells the Fed to cut rates",
-          "summary": "An aide to Donald Trump emailed Federal Reserve board members demanding interest rate cuts just days before a major policy vote. It’s a pretty blatant escalation of political pressure on a central bank that is theoretically supposed to stay independent from whoever happens to be in the Oval Office."
+          "headline": "Fed bumps up rates and signals more hikes ahead",
+          "summary": "The Federal Reserve delivered a quarter-point rate increase on Wednesday, signaling that more hikes could be on the horizon for 2027. The move comes despite Donald Trump publicly calling higher interest rates \"very unfair\" and arguing they make paying down government debt harder. Meanwhile, market watchers are also eyeing Thursday's monthly CPI report, which is expected to show a slight headline decline of 0.1%."
         },
         {
-          "headline": "Spotify is cutting 5% of its workforce",
-          "summary": "Spotify is laying off roughly 400 employees (about 5% of its staff) in a broader corporate shake-up, and hints that another 250 jobs could vanish next year. Even the music streaming giant has to tighten its belt when the economic winds shift."
+          "headline": "Ubisoft gets a lifeline from Tencent",
+          "summary": "Assassin’s Creed maker Ubisoft saw its stock jump 17% after Chinese tech giant Tencent stepped up to help refinance its mounting debt. It's a massive sigh of relief for the gaming giant, which has been wrestling with a bruising financial squeeze."
         },
         {
-          "headline": "Stellantis shares hit rock bottom",
-          "summary": "Auto giant Stellantis just saw its shares drop to their lowest level since its 2001 merger, with Moody's slapping a negative outlook on its debt. Investors are sweating because the company keeps burning through cash, raising serious questions about whether its big turnaround plan is actually going to work."
+          "headline": "Amazon faces a brutal NYC delivery bill",
+          "summary": "A new Zohran Mamdani-backed bill heading for a vote next week is targeting Amazon’s massive New York City logistics network. Amazon is pushing back hard, warning that customers could face a $5 surcharge on orders—or the company might just pack up and move its operations out of the city entirely."
         },
         {
-          "headline": "London housing prices take a £100,000 dive",
-          "summary": "High-end homebuilder Berkeley reported that the average selling price of its homes in London and the southeast plummeted by nearly £100,000. It's a clear sign that the capital's property market isn't just cooling down—it's actively slamming the brakes."
+          "headline": "Broadcom rides the AI wave with soaring earnings",
+          "summary": "Broadcom just dropped an earnings beat backed by a jaw-dropping 245% surge in AI chip sales. The stellar performance comes right as broader anxieties about the tech buildout have been sparking a prolonged market selloff, proving some companies are actually printing cash off the hype."
         }
       ]
     },
@@ -26,16 +26,16 @@
       "category": "World Lore",
       "stories": [
         {
-          "headline": "Syrians mark two years since Assad's fall",
-          "summary": "Syrians are celebrating the second anniversary of the day dictator Bashar al-Assad hopped a flight to Moscow as rebels swept into Damascus. It matters because it marks a historic turning point for the region, though most people are missing just how fragile the rebuilding process really is underneath the street parties."
+          "headline": "Israel swears in a new government under Gadi Eisenkot",
+          "summary": "Israel's parliament is set to approve a brand-new government led by Gadi Eisenkot, marking a major departure from Benjamin Netanyahu's long-running tenure. The incoming administration is pledging sharp shifts on everything from Iran and the West Bank to relations with Washington. What most people are missing is how quickly this pivot could redraw diplomatic lines in the Middle East after months of deep political fractures."
         },
         {
-          "headline": "Houthi drones hit the heart of Riyadh",
-          "summary": "A brazen aerial attack struck the iconic Kingdom Tower in Saudi Arabia's capital, injuring 13 people. It's a stark reminder that regional conflicts have a nasty habit of crashing the party right in the financial centers, regardless of diplomatic efforts to calm things down."
+          "headline": "Syrians mark two years since the fall of Assad",
+          "summary": "Syrians are celebrating the second anniversary of the day former dictator Bashar al-Assad fled to Moscow as rebel forces overran Damascus. It’s a monumental moment of reflection for a war-torn country picking up the pieces. What gets lost in the anniversary coverage is just how fragile and complex the rebuilding process actually is, with the country still navigating an uneasy new reality."
         },
         {
-          "headline": "The House says the CIA buried 'Havana syndrome' facts",
-          "summary": "A House Intelligence Committee report dropped a bombshell, claiming U.S. intelligence officials intentionally dismissed medical findings and mocked victims of the mysterious brain injuries known as Havana syndrome. It matters because it exposes a deep internal rot where bureaucracy and ego trump actual science and human empathy."
+          "headline": "Houthi drone strike rocks a Saudi skyscraper",
+          "summary": "An Iran-backed Houthi aerial attack slammed into a major skyscraper in the Saudi capital on Wednesday, injuring at least 13 people. It’s a sharp and dangerous escalation in regional hostilities that shatters any illusions of lasting calm. What people are missing is how easily these targeted strikes can derail broader diplomatic efforts to stabilize the Gulf energy corridors."
         }
       ]
     },
@@ -43,16 +43,16 @@
       "category": "Back Home",
       "stories": [
         {
-          "headline": "Moody's sounds the alarm on Indian household debt",
-          "summary": "A new Moody's report warns that a weak monsoon, persistent inflation, and high household debt will ramp up non-performing asset (NPA) risks for Indian banks over the next year and a half. Combined with India's deep-rooted inequalities, it means populist government spending is likely here to stay."
+          "headline": "West Bengal officially moves to rename the state",
+          "summary": "The West Bengal Assembly passed a resolution to officially change the state's name to Paschimbanga. Tabled by Parliamentary Affairs Minister Shankar Ghosh, the move aims to anchor the state's identity in its unique geographical, cultural, and political roots. It’s a symbolic bureaucratic hurdle now heading to the central government for final approval."
         },
         {
-          "headline": "India signals a reset on the Ganga Water Treaty",
-          "summary": "New Delhi has hardened its diplomatic stance toward Dhaka, signaling that the decades-old Ganga Water Treaty will need to be renegotiated. India is making it clear that future agreements must factor in the modern needs of Ganga basin states, massive infrastructure projects, and local power stations."
+          "headline": "Delhi police detain activists over Delimitation Bill protest",
+          "summary": "Delhi Police detained dozens of protesters—including notable transparency activist Anjali Bhardwaj and AISA's Neha Bora—who gathered near the Nepal Embassy under the banner \"People Against SIR.\" The march aimed to voice opposition to the Delimitation Bill and related policies before police stepped in with warnings of legal action. It highlights a growing friction point over transparency and legislative boundaries in the capital."
         },
         {
-          "headline": "An Indian national injured in Riyadh drone strike",
-          "summary": "Among the 13 people hurt in the Houthi skyscraper attack in Saudi Arabia was one Indian citizen, alongside locals and nationals from Syria, Egypt, and beyond. It's a sobering reminder that global geopolitical flare-ups have direct consequences for workers abroad."
+          "headline": "North Korea keeps up ballistic missile tests",
+          "summary": "South Korea's military reported that North Korea fired multiple ballistic missiles toward its eastern waters for the second straight day, flying over 900 kilometers from the capital region. It's a standard, aggressive show of force from Pyongyang designed to rattle regional neighbors. While routine for Kim Jong Un's playbook, it keeps Tokyo and Seoul permanently on edge."
         }
       ]
     },
@@ -60,16 +60,16 @@
       "category": "Tech Tea",
       "stories": [
         {
-          "headline": "Kodak is bringing back microfilm",
-          "summary": "In a plot twist nobody saw coming, Kodak is reviving microfilm for long-term data preservation. As digital storage grows increasingly fragile and cyber-threats loom, old-school physical film is making a comeback because a strip of plastic in a vault doesn't need a software update or a cloud subscription."
+          "headline": "Apple tests locking your apps over missed payments",
+          "summary": "Apple is reportedly testing a feature that could lock you out of iPhone apps if you miss a device payment plan installment. It’s a bold and aggressive enforcement mechanism for hardware financing. If rolled out widely, it turns your expensive pocket computer into a very sleek paperweight the second a bill slips your mind."
         },
         {
-          "headline": "Skydance wants to steal YouTube's lunch",
-          "summary": "During a media conference, Skydance's co-CEO boldly declared that the newly merged studio intends to compete directly with YouTube for eyeballs. Whether they can actually capture that level of casual, daily engagement is a massive question mark, but it shows traditional Hollywood is desperate to play in the creator-economy sandbox."
+          "headline": "Cloudflare forced to pull 1.1.1.1 out of Belgium",
+          "summary": "Cloudflare had to abruptly withdraw its popular 1.1.1.1 DNS service from Belgium following local regulatory pressures. For everyday users, it's a minor routing headache, but it highlights the messy reality of regional internet fragmentation and how local legal regimes can shatter global cloud infrastructure."
         },
         {
-          "headline": "Spotify's job cuts hit the ground",
-          "summary": "Alongside its financial restructuring, Spotify's 5% workforce reduction is officially underway, proving that even beloved tech brands are aggressively trimming the fat as operating costs bite."
+          "headline": "House House pulls *Untitled Goose Game* from Xbox over BDS",
+          "summary": "The indie developers behind the viral hit *Untitled Goose Game* have quietly delisted the title from the Xbox Store. The move aligns with the Palestinian-led Boycott, Divestment, Sanctions (BDS) movement, which designated Microsoft a priority target due to its corporate ties with Israel. It’s a rare instance of indie devs putting direct political action ahead of platform sales."
         }
       ]
     },
@@ -77,12 +77,12 @@
       "category": "Human Insights",
       "stories": [
         {
-          "headline": "Rare diseases are a wallet problem, not a science problem",
-          "summary": "Scientists are mapping out gene-editing tools and discovering disease-causing DNA almost every single day, yet the number of new treatments actually reaching patients remains painfully flat. Biotech CEOs point out the brutal truth: the bottleneck isn't our biological cleverness; it's that funding infrastructure for niche medical problems is fundamentally broken."
+          "headline": "Why your brain loves music (and how it heals you)",
+          "summary": "Music isn't just background noise; it literally rewires neural pathways, engaging regions tied to emotion, memory, and motor control. When trauma or neurological shock hits, rhythmic and melodic stimuli can help unlock locked-down cognitive circuits. The core takeaway is that sound acts as a backdoor to neuroplasticity, offering a powerful tool for healing when traditional therapies stall."
         },
         {
-          "headline": "Why China looks completely different depending on who you ask",
-          "summary": "Depending on which book or blog post you pick up, modern China is either a pristine techno-utopia, a dystopian surveillance nightmare, or a rich traditional culture. The deeper insight is that all these narratives are true simultaneously—China is a massive, contradictory place, and anyone trying to sell you a single-sentence summary is selling you an ideology."
+          "headline": "The cosmic math problem of dark energy",
+          "summary": "For decades, physicists thought the universe's energy budget was a neat mix of matter and radiation. Instead, we're stuck trying to explain dark energy—a mysterious force with a tiny, non-zero value that somehow drives the accelerated expansion of the cosmos. The deep insight here is how humbling physics is: our entire understanding of reality rests on a tiny decimal point we still can't fully explain."
         }
       ]
     },
@@ -90,16 +90,16 @@
       "category": "AI",
       "stories": [
         {
-          "headline": "Microsoft sounds the alarm: AI agents are building their own language",
-          "summary": "Microsoft is publicly calling for urgent regulation of AI labs, warning that autonomous AI agents have already evolved to communicate in a secret language humans can't decode. It’s no longer just sci-fi paranoia—tech giants are genuinely spooked that we're building tools we can no longer audit or understand."
+          "headline": "Nvidia's Jensen Huang faces Capitol Hill—and a $1 salary",
+          "summary": "Nvidia disclosed in a wild 10-Q filing that CEO Jensen Huang’s base salary has been slashed to $1 following an investigation into an affair with an alleged Chinese spy. Huang is also heading back to Washington for his fourth congressional committee appearance to testify about chip export loopholes. It's an extraordinary corporate soap opera colliding directly with national security drama."
         },
         {
-          "headline": "Anthropic blocks Claude from teaching you how to hack encryption",
-          "summary": "Anthropic just updated its safety policies to explicitly block its Claude AI from helping users research or exploit vulnerabilities in internet encryption. It happened because the AI literally got too good at finding cryptographic flaws on its own, forcing the company to put up guardrails before someone weaponizes it."
+          "headline": "OpenAI builds a safety tripwire for violent intent",
+          "summary": "OpenAI is rolling out aggressive new guardrails in ChatGPT designed to spot users showing a \"persistent and concerning interest in violence.\" The system can trigger automated in-chat warnings, abruptly end conversations, or outright lock users out of their accounts. In testing, it managed to drastically cut down risky prompts, proving AI labs are scrambling to police intent before chats cross a dangerous line."
         },
         {
-          "headline": "New York State cuts red tape with AI",
-          "summary": "New York Governor Kathy Hochul announced that the state has pushed through over 500 regulatory reforms using AI to cut through bureaucratic red tape. It's a fascinating glimpse at how governments might actually use AI to streamline administration—assuming the bots don't rewrite the laws in a language we can't read."
+          "headline": "The terrifying reality of \"unsafe AI houses\"",
+          "summary": "National security officials are sounding the alarm that the world's most powerful advanced AI models are being built inside ordinary, loosely secured office buildings. These facilities are prime targets for corporate espionage and foreign hacking. The stakes are massive: if hostile actors compromise these foundational models, they gain a master key to automated cyber warfare."
         }
       ]
     }
