@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-10T12:01:01.879861+00:00",
+  "generated_at": "2026-12-11T12:00:57.226268+00:00",
   "sections": [
     {
       "category": "Money Talk",
       "stories": [
         {
-          "headline": "Fed bumps up rates and signals more hikes ahead",
-          "summary": "The Federal Reserve delivered a quarter-point rate increase on Wednesday, signaling that more hikes could be on the horizon for 2027. The move comes despite Donald Trump publicly calling higher interest rates \"very unfair\" and arguing they make paying down government debt harder. Meanwhile, market watchers are also eyeing Thursday's monthly CPI report, which is expected to show a slight headline decline of 0.1%."
+          "headline": "Oil prices take a tumble",
+          "summary": "Crude prices dropped 4% to around $87 a barrel, hitting their lowest point since August. Why? Shifting political winds in Washington and Israel are making traders genuinely hopeful that the conflict with Iran might actually de-escalate. Less war risk means less panic at the pump."
         },
         {
-          "headline": "Ubisoft gets a lifeline from Tencent",
-          "summary": "Assassin’s Creed maker Ubisoft saw its stock jump 17% after Chinese tech giant Tencent stepped up to help refinance its mounting debt. It's a massive sigh of relief for the gaming giant, which has been wrestling with a bruising financial squeeze."
+          "headline": "Jensen Huang faces a brutal congressional grilling",
+          "summary": "Nvidia CEO Jensen Huang had a rough week behind closed doors on Capitol Hill, with lawmakers basically telling him they hated his testimony. It doesn't help that just days earlier, Huang admitted that Nvidia's high-powered AI chips had somehow been smuggled into China—triggering massive national security alarm bells and erasing his recent stock market bump entirely."
         },
         {
-          "headline": "Amazon faces a brutal NYC delivery bill",
-          "summary": "A new Zohran Mamdani-backed bill heading for a vote next week is targeting Amazon’s massive New York City logistics network. Amazon is pushing back hard, warning that customers could face a $5 surcharge on orders—or the company might just pack up and move its operations out of the city entirely."
+          "headline": "The UK economy stalls out completely",
+          "summary": "Britain’s GDP flatlined in October, coming in much weaker than analysts expected as households got squeezed by higher energy costs. On the bright side, at least the nation's shopping centres might get a second life—experts are warning that over 200 ageing malls need to be completely bulldozed or turned into housing and hotels because we just don't shop the way we used to."
         },
         {
-          "headline": "Broadcom rides the AI wave with soaring earnings",
-          "summary": "Broadcom just dropped an earnings beat backed by a jaw-dropping 245% surge in AI chip sales. The stellar performance comes right as broader anxieties about the tech buildout have been sparking a prolonged market selloff, proving some companies are actually printing cash off the hype."
+          "headline": "Nissan drops $1.4 billion on American hybrids",
+          "summary": "In a massive bet on what drivers actually want right now, Nissan is pumping cash into its plants in Tennessee and Mississippi. They're gearing up to build a brand-new lineup of hybrid SUVs and trucks, proving that the automotive world is still hedging its bets hard on hybrids while full electric adoption hits speed bumps."
         }
       ]
     },
@@ -26,16 +26,20 @@
       "category": "World Lore",
       "stories": [
         {
-          "headline": "Israel swears in a new government under Gadi Eisenkot",
-          "summary": "Israel's parliament is set to approve a brand-new government led by Gadi Eisenkot, marking a major departure from Benjamin Netanyahu's long-running tenure. The incoming administration is pledging sharp shifts on everything from Iran and the West Bank to relations with Washington. What most people are missing is how quickly this pivot could redraw diplomatic lines in the Middle East after months of deep political fractures."
+          "headline": "Putin flexes his nuclear arsenal",
+          "summary": "During a sprawling year-end news conference, Vladimir Putin loudly boasted that Russia has far more battlefield nukes than NATO. While he's claiming his forces are making steady gains in Ukraine, the reality is that the grinding war is quietly taking a massive, unsustainable toll on the Russian economy. Most people miss that Putin's bravado is often just a smokescreen for domestic financial strain."
         },
         {
-          "headline": "Syrians mark two years since the fall of Assad",
-          "summary": "Syrians are celebrating the second anniversary of the day former dictator Bashar al-Assad fled to Moscow as rebel forces overran Damascus. It’s a monumental moment of reflection for a war-torn country picking up the pieces. What gets lost in the anniversary coverage is just how fragile and complex the rebuilding process actually is, with the country still navigating an uneasy new reality."
+          "headline": "A historic political earthquake in Israel",
+          "summary": "In a massive shift, longtime Prime Minister Benjamin Netanyahu has been unseated, paving the way for newcomer Gadi Eisenkot to take the helm and form a new coalition government. President Trump has already invited Eisenkot to the White House, marking the first time in forever that U.S. leadership will have to build a rapport with an Israeli PM who isn't named Bibi."
         },
         {
-          "headline": "Houthi drone strike rocks a Saudi skyscraper",
-          "summary": "An Iran-backed Houthi aerial attack slammed into a major skyscraper in the Saudi capital on Wednesday, injuring at least 13 people. It’s a sharp and dangerous escalation in regional hostilities that shatters any illusions of lasting calm. What people are missing is how easily these targeted strikes can derail broader diplomatic efforts to stabilize the Gulf energy corridors."
+          "headline": "The tragic, circular life of your old winter coat",
+          "summary": "Ever wonder where those clothes you drop into a charity bin actually end up? A fascinating look at Nairobi's Gikomba market reveals that western cast-offs—from denim to wedding dresses—are shipped over en masse and sold as \"brand-new secondhand.\" It's a massive global trade that keeps lower-income markets clothed, while quietly outsourcing our fashion waste problem."
+        },
+        {
+          "headline": "Ursula von der Leyen calls it quits after 2029",
+          "summary": "The EU chief has officially ruled out running for a third term when her current stint ends. While she didn't spill the beans on what she'll do next, she did mention wanting to spend more time with family. It's a major impending power vacuum at the top of European politics that Brussels is going to have to start sweating over soon."
         }
       ]
     },
@@ -43,16 +47,16 @@
       "category": "Back Home",
       "stories": [
         {
-          "headline": "West Bengal officially moves to rename the state",
-          "summary": "The West Bengal Assembly passed a resolution to officially change the state's name to Paschimbanga. Tabled by Parliamentary Affairs Minister Shankar Ghosh, the move aims to anchor the state's identity in its unique geographical, cultural, and political roots. It’s a symbolic bureaucratic hurdle now heading to the central government for final approval."
+          "headline": "Yogi Adityanath’s interest-free lifeline for women",
+          "summary": "Ahead of the upcoming Uttar Pradesh polls, the state government has rolled out the 'Mukhyamantri Karmasheel Atmanirbhar Mahila Yojana' (CM-Kamal) scheme, handing out ₹20,000 interest-free loans to roughly three crore women voters. It's a massive, targeted push to boost self-employment and women-led micro-enterprises right when it matters most politically."
         },
         {
-          "headline": "Delhi police detain activists over Delimitation Bill protest",
-          "summary": "Delhi Police detained dozens of protesters—including notable transparency activist Anjali Bhardwaj and AISA's Neha Bora—who gathered near the Nepal Embassy under the banner \"People Against SIR.\" The march aimed to voice opposition to the Delimitation Bill and related policies before police stepped in with warnings of legal action. It highlights a growing friction point over transparency and legislative boundaries in the capital."
+          "headline": "Why multinationals are selling their Indian tech arms",
+          "summary": "From Best Buy to Olam, major global companies are quietly offloading their captive tech operations (GCCs) to Indian IT service providers. Companies are realising it's often smarter to hand over the operational headache of running massive tech hubs to local experts while keeping core product strategies close to home."
         },
         {
-          "headline": "North Korea keeps up ballistic missile tests",
-          "summary": "South Korea's military reported that North Korea fired multiple ballistic missiles toward its eastern waters for the second straight day, flying over 900 kilometers from the capital region. It's a standard, aggressive show of force from Pyongyang designed to rattle regional neighbors. While routine for Kim Jong Un's playbook, it keeps Tokyo and Seoul permanently on edge."
+          "headline": "A heartbreaking wake-up call on road safety",
+          "summary": "In Visakhapatnam, Anakapalli, and ASR districts, four people—including two young boys—were tragically killed in separate road accidents. One of the victims was a 15-year-old who had secretly taken a car out for a spin with friends without telling their parents, highlighting a terrifyingly common youth safety blind spot."
         }
       ]
     },
@@ -60,16 +64,20 @@
       "category": "Tech Tea",
       "stories": [
         {
-          "headline": "Apple tests locking your apps over missed payments",
-          "summary": "Apple is reportedly testing a feature that could lock you out of iPhone apps if you miss a device payment plan installment. It’s a bold and aggressive enforcement mechanism for hardware financing. If rolled out widely, it turns your expensive pocket computer into a very sleek paperweight the second a bill slips your mind."
+          "headline": "Big Walk developer drops a political bombshell",
+          "summary": "At The Game Awards, indie studio House House won an award for their game *Big Walk*, but developer Jake Strasser used his acceptance speech to call for an Xbox boycott and shout \"Free Palestine.\" It earned a 25-second round of applause from the crowd and proved once again that the gaming industry isn't afraid to bring geopolitics onto the main stage."
         },
         {
-          "headline": "Cloudflare forced to pull 1.1.1.1 out of Belgium",
-          "summary": "Cloudflare had to abruptly withdraw its popular 1.1.1.1 DNS service from Belgium following local regulatory pressures. For everyday users, it's a minor routing headache, but it highlights the messy reality of regional internet fragmentation and how local legal regimes can shatter global cloud infrastructure."
+          "headline": "Chamberlain tries to secretly steal your garage data",
+          "summary": "Garage door giant Chamberlain tried to sneak a forever-license into its new Terms of Service, giving itself legal permission to use your door data—and presumably train AI on it. After a swift and furious internet public outcry, the company quickly backed down, proving that consumers are getting fiercely protective of their smart-home privacy."
         },
         {
-          "headline": "House House pulls *Untitled Goose Game* from Xbox over BDS",
-          "summary": "The indie developers behind the viral hit *Untitled Goose Game* have quietly delisted the title from the Xbox Store. The move aligns with the Palestinian-led Boycott, Divestment, Sanctions (BDS) movement, which designated Microsoft a priority target due to its corporate ties with Israel. It’s a rare instance of indie devs putting direct political action ahead of platform sales."
+          "headline": "Amazon is building mobile AI gadgets for 2027",
+          "summary": "Hardware chief Panos Panay has all but confirmed that Amazon is jumping into the wearable AI hardware game. Whether it's smart glasses or entirely new form factors, Amazon is betting big that consumers will soon want their AI assistants strapped to their faces or carried in their pockets."
+        },
+        {
+          "headline": "The Fallout train keeps rolling",
+          "summary": "If you loved Amazon’s *Fallout* adaptation, mark your calendar: season 3 is officially dropping in the summer of 2027. Amazon rolled out a brief, post-apocalyptic teaser trailer that gives fans just enough grit to chew on while we wait a couple of years for the wasteland to return."
         }
       ]
     },
@@ -77,12 +85,12 @@
       "category": "Human Insights",
       "stories": [
         {
-          "headline": "Why your brain loves music (and how it heals you)",
-          "summary": "Music isn't just background noise; it literally rewires neural pathways, engaging regions tied to emotion, memory, and motor control. When trauma or neurological shock hits, rhythmic and melodic stimuli can help unlock locked-down cognitive circuits. The core takeaway is that sound acts as a backdoor to neuroplasticity, offering a powerful tool for healing when traditional therapies stall."
+          "headline": "99% of your mind is on autopilot—here is how to break it",
+          "summary": "Philosopher Robert Greene points out that our brains spend almost all day trapped in routine, frantic busywork. The antidote? Actively seeking out moments of \"the sublime\"—that rare, jarring jolt of awe and terror when you look at a massive mountain range or a starry night sky. It forces your brain out of its daily feedback loop and snaps you back into actual presence."
         },
         {
-          "headline": "The cosmic math problem of dark energy",
-          "summary": "For decades, physicists thought the universe's energy budget was a neat mix of matter and radiation. Instead, we're stuck trying to explain dark energy—a mysterious force with a tiny, non-zero value that somehow drives the accelerated expansion of the cosmos. The deep insight here is how humbling physics is: our entire understanding of reality rests on a tiny decimal point we still can't fully explain."
+          "headline": "How to spot (and build) an \"impact player\"",
+          "summary": "Some people just clock in and do their jobs, while others are \"impact players\" who quietly elevate the performance of everyone around them. The secret to building a team of these unicorns isn't demanding rigid adherence to a job description; it's creating clear expectations coupled with a psychologically safe environment where smart people feel free to experiment, lead, and step outside their lanes."
         }
       ]
     },
@@ -90,16 +98,20 @@
       "category": "AI",
       "stories": [
         {
-          "headline": "Nvidia's Jensen Huang faces Capitol Hill—and a $1 salary",
-          "summary": "Nvidia disclosed in a wild 10-Q filing that CEO Jensen Huang’s base salary has been slashed to $1 following an investigation into an affair with an alleged Chinese spy. Huang is also heading back to Washington for his fourth congressional committee appearance to testify about chip export loopholes. It's an extraordinary corporate soap opera colliding directly with national security drama."
+          "headline": "Global passport systems have a massive \"God Mode\" flaw",
+          "summary": "Security researchers dropped a bombshell revealing that critical flaws in border and immigration systems have accidentally exposed the sensitive passport and visa data of millions of travelers—including top government officials and corporate executives. It’s a terrifying reminder that the digital infrastructure keeping track of who crosses borders is often held together by digital duct tape."
         },
         {
-          "headline": "OpenAI builds a safety tripwire for violent intent",
-          "summary": "OpenAI is rolling out aggressive new guardrails in ChatGPT designed to spot users showing a \"persistent and concerning interest in violence.\" The system can trigger automated in-chat warnings, abruptly end conversations, or outright lock users out of their accounts. In testing, it managed to drastically cut down risky prompts, proving AI labs are scrambling to police intent before chats cross a dangerous line."
+          "headline": "A veteran Google engineer quits over \"reckless\" AI weapons",
+          "summary": "After 14 years at Google, senior engineer Jeff Klingner publicly resigned, slamming the company's break with its historical stance against building AI weapons. He pointed the finger at what he calls the \"reckless pace of AI development,\" showing that internal friction inside tech giants over military contracts is starting to boil over."
         },
         {
-          "headline": "The terrifying reality of \"unsafe AI houses\"",
-          "summary": "National security officials are sounding the alarm that the world's most powerful advanced AI models are being built inside ordinary, loosely secured office buildings. These facilities are prime targets for corporate espionage and foreign hacking. The stakes are massive: if hostile actors compromise these foundational models, they gain a master key to automated cyber warfare."
+          "headline": "Anthropic claims its AI can now improve itself",
+          "summary": "In a new risk report update, AI lab Anthropic revealed that an internal model has shown the capability to actually improve its own code and performance. It’s a major milestone on the road toward recursive self-improvement—the exact kind of breakthrough that has safety researchers both fascinated and quietly biting their nails."
+        },
+        {
+          "headline": "State medical boards try to put a leash on rogue AI",
+          "summary": "As autonomous AI agents and automated diagnosis tools flood healthcare settings without a clear federal rulebook, state medical boards are stepping into the regulatory vacuum. They’re racing to establish guardrails to make sure an experimental algorithm doesn't start making life-or-death clinical calls without human supervision."
         }
       ]
     }
