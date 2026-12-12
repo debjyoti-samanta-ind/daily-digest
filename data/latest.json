@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-11T12:00:57.226268+00:00",
+  "generated_at": "2026-12-12T12:00:46.455631+00:00",
   "sections": [
     {
       "category": "Money Talk",
       "stories": [
         {
-          "headline": "Oil prices take a tumble",
-          "summary": "Crude prices dropped 4% to around $87 a barrel, hitting their lowest point since August. Why? Shifting political winds in Washington and Israel are making traders genuinely hopeful that the conflict with Iran might actually de-escalate. Less war risk means less panic at the pump."
+          "headline": "- Congress actually gets its act together, funding bill passes",
+          "summary": "Washington narrowly avoided a government shutdown after the Senate passed a massive funding bill that keeps the lights on through March 2027. It's a nice change of pace from the usual last-minute panic, buying everyone a couple of years of fiscal peace of mind."
         },
         {
-          "headline": "Jensen Huang faces a brutal congressional grilling",
-          "summary": "Nvidia CEO Jensen Huang had a rough week behind closed doors on Capitol Hill, with lawmakers basically telling him they hated his testimony. It doesn't help that just days earlier, Huang admitted that Nvidia's high-powered AI chips had somehow been smuggled into China—triggering massive national security alarm bells and erasing his recent stock market bump entirely."
+          "headline": "- Weight-loss drugs are coming for your festive treats",
+          "summary": "A new report suggests that the rise of GLP-1 meds like Ozempic is going to trim a cool £100 million off UK festive food and drink sales this season. Turns out when people's appetites drop, they quietly skip the extra bottles of Baileys, meat, and tubs of Quality Street."
         },
         {
-          "headline": "The UK economy stalls out completely",
-          "summary": "Britain’s GDP flatlined in October, coming in much weaker than analysts expected as households got squeezed by higher energy costs. On the bright side, at least the nation's shopping centres might get a second life—experts are warning that over 200 ageing malls need to be completely bulldozed or turned into housing and hotels because we just don't shop the way we used to."
+          "headline": "- Ryanair and Jet2 suffer massive data breaches",
+          "summary": "A fresh wave of cyber-attacks has hit major travel companies, with Ryanair confirming a breach impacting roughly 500,000 passengers and Jet2 reporting another 75,000 customers caught in the crossfire. If you've flown recently, keep an eye on your accounts—it's becoming a grimly reliable holiday tradition."
         },
         {
-          "headline": "Nissan drops $1.4 billion on American hybrids",
-          "summary": "In a massive bet on what drivers actually want right now, Nissan is pumping cash into its plants in Tennessee and Mississippi. They're gearing up to build a brand-new lineup of hybrid SUVs and trucks, proving that the automotive world is still hedging its bets hard on hybrids while full electric adoption hits speed bumps."
+          "headline": "- UK water companies' debts might become public problem number one",
+          "summary": "The UK’s statistics agency is seriously considering reclassifying over £90 billion of English and Welsh water company debt as public debt. If they pull the trigger, it removes the main financial barrier keeping the government from just fully nationalizing the struggling sector."
         }
       ]
     },
@@ -26,20 +26,16 @@
       "category": "World Lore",
       "stories": [
         {
-          "headline": "Putin flexes his nuclear arsenal",
-          "summary": "During a sprawling year-end news conference, Vladimir Putin loudly boasted that Russia has far more battlefield nukes than NATO. While he's claiming his forces are making steady gains in Ukraine, the reality is that the grinding war is quietly taking a massive, unsustainable toll on the Russian economy. Most people miss that Putin's bravado is often just a smokescreen for domestic financial strain."
+          "headline": "- Catalan separatist Puigdemont returns to Spain",
+          "summary": "Former Catalan leader Carles Puigdemont has landed back in Spain nearly a decade after fleeing to Belgium to dodge prison over a failed independence declaration. What happened: He's testing the shifting political winds in Madrid as right-wing nationalist movements gain serious traction across Europe. What people are missing: This isn't just a legal homecoming; it's a stress test for Spain's fragile political stability."
         },
         {
-          "headline": "A historic political earthquake in Israel",
-          "summary": "In a massive shift, longtime Prime Minister Benjamin Netanyahu has been unseated, paving the way for newcomer Gadi Eisenkot to take the helm and form a new coalition government. President Trump has already invited Eisenkot to the White House, marking the first time in forever that U.S. leadership will have to build a rapport with an Israeli PM who isn't named Bibi."
+          "headline": "- EU budget delays leave Ukraine support in limbo",
+          "summary": "European leaders pushed back their blockbuster budget negotiations, leaving the bloc's spending priorities—and crucially, future financial support for Ukraine—hanging in the air. What happened: Internal disagreements and delayed timelines mean the EU is dragging its feet on cash commitments. What people are missing: While everyone is distracted by local nationalist gains, the quiet erosion of predictable, long-term funding for Kyiv is becoming a glaring vulnerability."
         },
         {
-          "headline": "The tragic, circular life of your old winter coat",
-          "summary": "Ever wonder where those clothes you drop into a charity bin actually end up? A fascinating look at Nairobi's Gikomba market reveals that western cast-offs—from denim to wedding dresses—are shipped over en masse and sold as \"brand-new secondhand.\" It's a massive global trade that keeps lower-income markets clothed, while quietly outsourcing our fashion waste problem."
-        },
-        {
-          "headline": "Ursula von der Leyen calls it quits after 2029",
-          "summary": "The EU chief has officially ruled out running for a third term when her current stint ends. While she didn't spill the beans on what she'll do next, she did mention wanting to spend more time with family. It's a major impending power vacuum at the top of European politics that Brussels is going to have to start sweating over soon."
+          "headline": "- Massive explosion rocks Serbian explosives factory",
+          "summary": "A catastrophic blast at an explosives factory near Belgrade caused fatalities, injured hundreds, and forced emergency evacuations after leveling nearby homes. What happened: Safety protocols and infrastructure failed spectacularly in a high-risk industrial zone. What people are missing: Behind the tragic local headlines, it's a stark reminder of how dangerously close Europe's aging industrial defense and chemical supply chains are to catastrophic failure."
         }
       ]
     },
@@ -47,16 +43,16 @@
       "category": "Back Home",
       "stories": [
         {
-          "headline": "Yogi Adityanath’s interest-free lifeline for women",
-          "summary": "Ahead of the upcoming Uttar Pradesh polls, the state government has rolled out the 'Mukhyamantri Karmasheel Atmanirbhar Mahila Yojana' (CM-Kamal) scheme, handing out ₹20,000 interest-free loans to roughly three crore women voters. It's a massive, targeted push to boost self-employment and women-led micro-enterprises right when it matters most politically."
+          "headline": "- ‘A Knight Of The Seven Kingdoms’ drops a teaser",
+          "summary": "Good news for Westeros fans: HBO has officially unveiled the release date and first look for the upcoming *Game of Thrones* prequel. George R.R. Martin is co-creating, so fingers crossed we get some classic grit without the eighth-season facepalm."
         },
         {
-          "headline": "Why multinationals are selling their Indian tech arms",
-          "summary": "From Best Buy to Olam, major global companies are quietly offloading their captive tech operations (GCCs) to Indian IT service providers. Companies are realising it's often smarter to hand over the operational headache of running massive tech hubs to local experts while keeping core product strategies close to home."
+          "headline": "- Operation Gaja suspended after tragic end to tusker rescue",
+          "summary": "Forest officials in Karnataka suffered a heartbreaking setback after a wild tusker captured near Belur tragically died on its way to Bandipur. The operation, meant to safely relocate the animal, highlights the increasingly fraught, high-stakes wildlife management clashes playing out across India's shrinking green corridors."
         },
         {
-          "headline": "A heartbreaking wake-up call on road safety",
-          "summary": "In Visakhapatnam, Anakapalli, and ASR districts, four people—including two young boys—were tragically killed in separate road accidents. One of the victims was a 15-year-old who had secretly taken a car out for a spin with friends without telling their parents, highlighting a terrifyingly common youth safety blind spot."
+          "headline": "- Congress faces a brutal Bihar dilemma",
+          "summary": "The grand old party is stuck between a rock and a hard place trying to figure out whether to split or stay in its alliance with the RJD in Bihar. It’s the classic electoral conundrum: hitch your wagon to regional heavyweights or go it alone and risk fading into irrelevance."
         }
       ]
     },
@@ -64,20 +60,16 @@
       "category": "Tech Tea",
       "stories": [
         {
-          "headline": "Big Walk developer drops a political bombshell",
-          "summary": "At The Game Awards, indie studio House House won an award for their game *Big Walk*, but developer Jake Strasser used his acceptance speech to call for an Xbox boycott and shout \"Free Palestine.\" It earned a 25-second round of applause from the crowd and proved once again that the gaming industry isn't afraid to bring geopolitics onto the main stage."
+          "headline": "- SpaceX builds a literal 64-foot wall for its data center",
+          "summary": "Tired of endless lawsuits claiming their Colossus data centers sound like a jet engine taking off, SpaceX is attempting to silence the neighborhood with a massive wall. What it is: A giant physical acoustic shield for a digital brain. Why it matters: As AI data centers proliferate, the clash between high-tech infrastructure and human eardrums is going to get very loud, very fast."
         },
         {
-          "headline": "Chamberlain tries to secretly steal your garage data",
-          "summary": "Garage door giant Chamberlain tried to sneak a forever-license into its new Terms of Service, giving itself legal permission to use your door data—and presumably train AI on it. After a swift and furious internet public outcry, the company quickly backed down, proving that consumers are getting fiercely protective of their smart-home privacy."
+          "headline": "- Discord ditches Electron for a Rust-based client",
+          "summary": "Discord is rolling out \"Discord Phoenix,\" a complete rebuild of its app using Rust instead of the resource-heavy Electron framework. What it is: A leaner, faster underlying code base for your favorite chat app. Why it matters: Your RAM is finally going to get a break, and it sets a new standard for desktop apps that have gotten way too bloated."
         },
         {
-          "headline": "Amazon is building mobile AI gadgets for 2027",
-          "summary": "Hardware chief Panos Panay has all but confirmed that Amazon is jumping into the wearable AI hardware game. Whether it's smart glasses or entirely new form factors, Amazon is betting big that consumers will soon want their AI assistants strapped to their faces or carried in their pockets."
-        },
-        {
-          "headline": "The Fallout train keeps rolling",
-          "summary": "If you loved Amazon’s *Fallout* adaptation, mark your calendar: season 3 is officially dropping in the summer of 2027. Amazon rolled out a brief, post-apocalyptic teaser trailer that gives fans just enough grit to chew on while we wait a couple of years for the wasteland to return."
+          "headline": "- WhatsApp rolls out a local AI scam detector",
+          "summary": "Meta's messaging app is launching a new on-device AI tool designed to spot scams, temporarily freeze sketchy chats, and warn users before they get fleeced. What it is: A privacy-first shield running locally on your phone. Why it matters: Scam automation is booming, so security features are quietly shifting from cloud-based monitoring to smart, localized defense."
         }
       ]
     },
@@ -85,12 +77,12 @@
       "category": "Human Insights",
       "stories": [
         {
-          "headline": "99% of your mind is on autopilot—here is how to break it",
-          "summary": "Philosopher Robert Greene points out that our brains spend almost all day trapped in routine, frantic busywork. The antidote? Actively seeking out moments of \"the sublime\"—that rare, jarring jolt of awe and terror when you look at a massive mountain range or a starry night sky. It forces your brain out of its daily feedback loop and snaps you back into actual presence."
+          "headline": "- Why Victorian readers hated the golden age of storytelling",
+          "summary": "We romanticize 19th-century England as the golden era of Dickens and Brontë, but Victorian critics like Andrew Lang absolutely hated what was being published at the time. The insight: Whenever a medium democratizes and explodes in popularity—whether it's serialized novels then or endless content feeds now—cultural elites always panic that mass taste is driving civilization off a cliff. We never learn to stop whining about \"kids these days and their newfangled books.\""
         },
         {
-          "headline": "How to spot (and build) an \"impact player\"",
-          "summary": "Some people just clock in and do their jobs, while others are \"impact players\" who quietly elevate the performance of everyone around them. The secret to building a team of these unicorns isn't demanding rigid adherence to a job description; it's creating clear expectations coupled with a psychologically safe environment where smart people feel free to experiment, lead, and step outside their lanes."
+          "headline": "- The invisible flight of scientific brain power",
+          "summary": "The U.S. has quietly shed scientific talent at a historic rate since 2025, accelerating a massive talent drain. The insight: Nations don't usually collapse in a dramatic fireball; they slowly bleed their smartest minds because institutional support, freedom, and stability dry up. If you make life hostile for the people who figure things out, they simply pack their bags and go where they are valued."
         }
       ]
     },
@@ -98,20 +90,16 @@
       "category": "AI",
       "stories": [
         {
-          "headline": "Global passport systems have a massive \"God Mode\" flaw",
-          "summary": "Security researchers dropped a bombshell revealing that critical flaws in border and immigration systems have accidentally exposed the sensitive passport and visa data of millions of travelers—including top government officials and corporate executives. It’s a terrifying reminder that the digital infrastructure keeping track of who crosses borders is often held together by digital duct tape."
+          "headline": "- Jensen Huang's Capitol Hill grilling gets uglier",
+          "summary": "Nvidia CEO Jensen Huang had another rough day in Congress, facing tough questions over his security clearance and the tech giant's looming financial and supply chain pressures. Why it matters: As AI hardware becomes a matter of national security, the cozy relationship between Silicon Valley founders and Washington is colliding with hard geopolitical reality."
         },
         {
-          "headline": "A veteran Google engineer quits over \"reckless\" AI weapons",
-          "summary": "After 14 years at Google, senior engineer Jeff Klingner publicly resigned, slamming the company's break with its historical stance against building AI weapons. He pointed the finger at what he calls the \"reckless pace of AI development,\" showing that internal friction inside tech giants over military contracts is starting to boil over."
+          "headline": "- Anthropic co-founder sets up a kid-sized AI trust",
+          "summary": "In a wild twist of philanthropy, an Anthropic co-founder is setting aside a piece of the AI boom so that every American kid born between 2022 and 2026 gets a financial stake in the company. Why it matters: It’s an interesting attempt to ensure the generational wealth generated by the AI revolution actually trickles down to the generation that will live with its consequences."
         },
         {
-          "headline": "Anthropic claims its AI can now improve itself",
-          "summary": "In a new risk report update, AI lab Anthropic revealed that an internal model has shown the capability to actually improve its own code and performance. It’s a major milestone on the road toward recursive self-improvement—the exact kind of breakthrough that has safety researchers both fascinated and quietly biting their nails."
-        },
-        {
-          "headline": "State medical boards try to put a leash on rogue AI",
-          "summary": "As autonomous AI agents and automated diagnosis tools flood healthcare settings without a clear federal rulebook, state medical boards are stepping into the regulatory vacuum. They’re racing to establish guardrails to make sure an experimental algorithm doesn't start making life-or-death clinical calls without human supervision."
+          "headline": "- Bipartisan AI safeguards get jammed in congressional dysfunction",
+          "summary": "Crucial national security bills aimed at keeping sensitive computer chips out of China have hit a brick wall in Congress. Why it matters: While tech labs move at the speed of light, Washington is dragging its feet, proving once again that partisan gridlock is our most reliable technology."
         }
       ]
     }
