@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-12T12:00:46.455631+00:00",
+  "generated_at": "2026-12-13T12:00:45.573277+00:00",
   "sections": [
     {
       "category": "Money Talk",
       "stories": [
         {
-          "headline": "- Congress actually gets its act together, funding bill passes",
-          "summary": "Washington narrowly avoided a government shutdown after the Senate passed a massive funding bill that keeps the lights on through March 2027. It's a nice change of pace from the usual last-minute panic, buying everyone a couple of years of fiscal peace of mind."
+          "headline": "- Congress kicks the budget can down the road again",
+          "summary": "President Trump signed a stopgap funding bill just in time to avoid a government shutdown, keeping the lights on through mid-March. Of course, this is just another temporary band-aid, meaning Washington is right back on track for another high-stakes game of financial chicken early next year."
         },
         {
-          "headline": "- Weight-loss drugs are coming for your festive treats",
-          "summary": "A new report suggests that the rise of GLP-1 meds like Ozempic is going to trim a cool £100 million off UK festive food and drink sales this season. Turns out when people's appetites drop, they quietly skip the extra bottles of Baileys, meat, and tubs of Quality Street."
+          "headline": "- BP is swimming in an Iran war windfall",
+          "summary": "While the rest of us stress over gas prices, BP is counting massive cash piles thanks to geopolitical chaos and conflict involving Iran. Investors are now holding their breath to see what the energy giant does with the loot—whether they pay down more debt, fund new projects, or bring back share buybacks."
         },
         {
-          "headline": "- Ryanair and Jet2 suffer massive data breaches",
-          "summary": "A fresh wave of cyber-attacks has hit major travel companies, with Ryanair confirming a breach impacting roughly 500,000 passengers and Jet2 reporting another 75,000 customers caught in the crossfire. If you've flown recently, keep an eye on your accounts—it's becoming a grimly reliable holiday tradition."
+          "headline": "- Germany’s dying auto industry is a lifeline for tank makers",
+          "summary": "In a grim economic twist, Germany’s collapsing automotive sector is proving to be a hiring goldmine for defense companies. As tank transmission maker RENK and other defense firms race to scale up production to meet surging global tensions, they're gobbling up skilled manufacturing talent that used to build sedans."
         },
         {
-          "headline": "- UK water companies' debts might become public problem number one",
-          "summary": "The UK’s statistics agency is seriously considering reclassifying over £90 billion of English and Welsh water company debt as public debt. If they pull the trigger, it removes the main financial barrier keeping the government from just fully nationalizing the struggling sector."
+          "headline": "- Manchester City’s tax bill catches up with them",
+          "summary": "An explosive new financial analysis suggests Manchester City may have dodged up to £58 million in taxes over eight seasons using clever \"image rights\" payments to players. It’s essentially been disguised as branding cash, but tax authorities and investigators are looking closely at whether it was just extra wages in disguise."
         }
       ]
     },
@@ -26,16 +26,20 @@
       "category": "World Lore",
       "stories": [
         {
-          "headline": "- Catalan separatist Puigdemont returns to Spain",
-          "summary": "Former Catalan leader Carles Puigdemont has landed back in Spain nearly a decade after fleeing to Belgium to dodge prison over a failed independence declaration. What happened: He's testing the shifting political winds in Madrid as right-wing nationalist movements gain serious traction across Europe. What people are missing: This isn't just a legal homecoming; it's a stress test for Spain's fragile political stability."
+          "headline": "- A massive explosion rocks Serbia’s arms hub",
+          "summary": "A colossal blast ripped through an explosives and weapons manufacturing plant near Belgrade, rattling the Western Balkans' biggest defense hub. While the immediate danger has passed, it’s a stark reminder of how fragile and overwhelmed these crucial supply chains are as global military demand skyrockets."
         },
         {
-          "headline": "- EU budget delays leave Ukraine support in limbo",
-          "summary": "European leaders pushed back their blockbuster budget negotiations, leaving the bloc's spending priorities—and crucially, future financial support for Ukraine—hanging in the air. What happened: Internal disagreements and delayed timelines mean the EU is dragging its feet on cash commitments. What people are missing: While everyone is distracted by local nationalist gains, the quiet erosion of predictable, long-term funding for Kyiv is becoming a glaring vulnerability."
+          "headline": "- Kyiv’s diplomats are officially on their own",
+          "summary": "Russia is escalating its relentless missile and drone blitz on central Kyiv, bringing the war right to the doorsteps of foreign embassies. Moscow's message to international diplomats is chillingly blunt: stay at your own risk, because we aren't changing our targets."
         },
         {
-          "headline": "- Massive explosion rocks Serbian explosives factory",
-          "summary": "A catastrophic blast at an explosives factory near Belgrade caused fatalities, injured hundreds, and forced emergency evacuations after leveling nearby homes. What happened: Safety protocols and infrastructure failed spectacularly in a high-risk industrial zone. What people are missing: Behind the tragic local headlines, it's a stark reminder of how dangerously close Europe's aging industrial defense and chemical supply chains are to catastrophic failure."
+          "headline": "- Israel’s government shift triggers street protests and a new U.S. ambassador",
+          "summary": "With Gadi Eisenkot taking over leadership, Israel is seeing a massive shakeup—complete with highway-blocking protests and a sigh of relief from Netanyahu critics. To steady the ship internationally, Eisenkot just tapped veteran diplomat Ron Prosor as the new U.S. ambassador, handing him the Herculean task of repairing Washington relations."
+        },
+        {
+          "headline": "- Morocco’s tricky balancing act in Gaza",
+          "summary": "Rabat is planning to send troops to join an international stabilization force in Gaza, walking a very fine diplomatic tightrope. While Morocco is framing the move as pure humanitarian aid and training for Palestinians, Israel is expecting those exact same troops to help disarm Hamas. Good luck threading that needle."
         }
       ]
     },
@@ -43,16 +47,16 @@
       "category": "Back Home",
       "stories": [
         {
-          "headline": "- ‘A Knight Of The Seven Kingdoms’ drops a teaser",
-          "summary": "Good news for Westeros fans: HBO has officially unveiled the release date and first look for the upcoming *Game of Thrones* prequel. George R.R. Martin is co-creating, so fingers crossed we get some classic grit without the eighth-season facepalm."
+          "headline": "- Virat Kohli smashes another world record",
+          "summary": "The hits just keep coming for Indian cricket royalty. Virat Kohli just notched his 56th ODI hundred (and his 87th in international cricket overall), officially surging past Sachin Tendulkar's legendary century counts in certain formats."
         },
         {
-          "headline": "- Operation Gaja suspended after tragic end to tusker rescue",
-          "summary": "Forest officials in Karnataka suffered a heartbreaking setback after a wild tusker captured near Belur tragically died on its way to Bandipur. The operation, meant to safely relocate the animal, highlights the increasingly fraught, high-stakes wildlife management clashes playing out across India's shrinking green corridors."
+          "headline": "- Vandalur’s fugitive tiger is finally back in custody",
+          "summary": "After an intense eight-day manhunt that had half the state glued to the news, the 12-year-old tiger that escaped the Arignar Anna Zoological Park has been safely tranquilized and recaptured. Veterinary teams pulled off a textbook rescue, meaning locals can finally take a collective sigh of relief."
         },
         {
-          "headline": "- Congress faces a brutal Bihar dilemma",
-          "summary": "The grand old party is stuck between a rock and a hard place trying to figure out whether to split or stay in its alliance with the RJD in Bihar. It’s the classic electoral conundrum: hitch your wagon to regional heavyweights or go it alone and risk fading into irrelevance."
+          "headline": "- Sri Lankan President Dissanayake booked as Republic Day Chief Guest",
+          "summary": "In a major diplomatic overture, the Modi government has officially invited Sri Lankan President Anura Kumara Dissanayake to be the chief guest at the upcoming Republic Day celebrations on January 26. It’s the first time in years a South Asian neighbor has scored the premier invite, signaling a strong push for regional ties."
         }
       ]
     },
@@ -60,16 +64,16 @@
       "category": "Tech Tea",
       "stories": [
         {
-          "headline": "- SpaceX builds a literal 64-foot wall for its data center",
-          "summary": "Tired of endless lawsuits claiming their Colossus data centers sound like a jet engine taking off, SpaceX is attempting to silence the neighborhood with a massive wall. What it is: A giant physical acoustic shield for a digital brain. Why it matters: As AI data centers proliferate, the clash between high-tech infrastructure and human eardrums is going to get very loud, very fast."
+          "headline": "- Ledger tells Bitcoin Taproot users to panic-buy software updates",
+          "summary": "Crypto hardware wallet maker Ledger dropped a nerve-wracking warning: a flaw in older versions of its Bitcoin app leaves users with Taproot addresses vulnerable to theft. If you've ever moved funds using an app older than version 2.6.0, the company wants you to assume your wallet is compromised and move your funds immediately."
         },
         {
-          "headline": "- Discord ditches Electron for a Rust-based client",
-          "summary": "Discord is rolling out \"Discord Phoenix,\" a complete rebuild of its app using Rust instead of the resource-heavy Electron framework. What it is: A leaner, faster underlying code base for your favorite chat app. Why it matters: Your RAM is finally going to get a break, and it sets a new standard for desktop apps that have gotten way too bloated."
+          "headline": "- Pioneer Works learns the hard way about hosting Palantir",
+          "summary": "Brooklyn arts and culture venue Pioneer Works is issuing deeply apologetic statements after facing fierce backlash for hosting a holiday party for defense tech firm Palantir. It turns out mixing avant-garde culture with military-adjacent AI contracting is a great way to trigger an instant PR nightmare."
         },
         {
-          "headline": "- WhatsApp rolls out a local AI scam detector",
-          "summary": "Meta's messaging app is launching a new on-device AI tool designed to spot scams, temporarily freeze sketchy chats, and warn users before they get fleeced. What it is: A privacy-first shield running locally on your phone. Why it matters: Scam automation is booming, so security features are quietly shifting from cloud-based monitoring to smart, localized defense."
+          "headline": "- Google’s latest image editor is terrifyingly good",
+          "summary": "Google just dropped \"Nano Banana 3\" (yes, that's what it's called), and it represents a massive leap in AI image manipulation. You can surgically adjust lighting, isolate object layers, and alter text within images so seamlessly that telling real photos from synthetic ones is officially becoming impossible."
         }
       ]
     },
@@ -77,12 +81,12 @@
       "category": "Human Insights",
       "stories": [
         {
-          "headline": "- Why Victorian readers hated the golden age of storytelling",
-          "summary": "We romanticize 19th-century England as the golden era of Dickens and Brontë, but Victorian critics like Andrew Lang absolutely hated what was being published at the time. The insight: Whenever a medium democratizes and explodes in popularity—whether it's serialized novels then or endless content feeds now—cultural elites always panic that mass taste is driving civilization off a cliff. We never learn to stop whining about \"kids these days and their newfangled books.\""
+          "headline": "- Why Victorian novel-reading feels so different from modern media",
+          "summary": "Long before algorithms fed us endless bite-sized content, the Victorians invented binge-reading through serialized novels by Charles Dickens and Emily Brontë. It turns out that the slow, deliberate pacing of 19th-century storytelling wired our brains for a completely different kind of literary immersion—one we desperately crave today as an antidote to screen burnout."
         },
         {
-          "headline": "- The invisible flight of scientific brain power",
-          "summary": "The U.S. has quietly shed scientific talent at a historic rate since 2025, accelerating a massive talent drain. The insight: Nations don't usually collapse in a dramatic fireball; they slowly bleed their smartest minds because institutional support, freedom, and stability dry up. If you make life hostile for the people who figure things out, they simply pack their bags and go where they are valued."
+          "headline": "- The scientific brain drain is real, and it’s accelerating",
+          "summary": "Since the start of 2025, the United States has quietly bled scientific talent at a historic rate, losing researchers faster than at any point in recorded history. It's a quiet crisis happening behind closed lab doors that could profoundly reshape global innovation for decades."
         }
       ]
     },
@@ -90,16 +94,16 @@
       "category": "AI",
       "stories": [
         {
-          "headline": "- Jensen Huang's Capitol Hill grilling gets uglier",
-          "summary": "Nvidia CEO Jensen Huang had another rough day in Congress, facing tough questions over his security clearance and the tech giant's looming financial and supply chain pressures. Why it matters: As AI hardware becomes a matter of national security, the cozy relationship between Silicon Valley founders and Washington is colliding with hard geopolitical reality."
+          "headline": "- Vance warns Silicon Valley: share the AI wealth or face a revolution",
+          "summary": "Vice President JD Vance dropped some heavy rhetoric in Miami, warning the world’s most powerful tech CEOs that they cannot hoard the productivity explosion of artificial intelligence. His blunt message to tech elites: if you don’t share the economic gains with everyday workers, expect a massive political and social backlash against American tech wealth."
         },
         {
-          "headline": "- Anthropic co-founder sets up a kid-sized AI trust",
-          "summary": "In a wild twist of philanthropy, an Anthropic co-founder is setting aside a piece of the AI boom so that every American kid born between 2022 and 2026 gets a financial stake in the company. Why it matters: It’s an interesting attempt to ensure the generational wealth generated by the AI revolution actually trickles down to the generation that will live with its consequences."
+          "headline": "- Former safety insiders are begging lawmakers to put the leash on AI labs",
+          "summary": "Internal whistleblowers who used to work on safety at OpenAI and Anthropic are officially turning to Congress for help. They're pushing for hard legislation to slow down frontier AI development, warning that the breakneck corporate race to beat competitors has totally gutted internal safety guardrails."
         },
         {
-          "headline": "- Bipartisan AI safeguards get jammed in congressional dysfunction",
-          "summary": "Crucial national security bills aimed at keeping sensitive computer chips out of China have hit a brick wall in Congress. Why it matters: While tech labs move at the speed of light, Washington is dragging its feet, proving once again that partisan gridlock is our most reliable technology."
+          "headline": "- OpenAI misses revenue targets as energy costs skyrocket",
+          "summary": "OpenAI is reportedly stumbling through a bit of a reality check, missing several major revenue targets in November. At the same time, new technical reports show that running massive AI queries is guzzling staggering amounts of water and power, forcing the company to defend its massive physical footprint as communities start pushing back."
         }
       ]
     }
