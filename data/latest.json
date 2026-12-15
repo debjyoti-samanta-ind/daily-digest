@@ -1,20 +1,24 @@
 {
-  "generated_at": "2026-12-14T12:00:54.462908+00:00",
+  "generated_at": "2026-12-15T12:00:53.732739+00:00",
   "sections": [
     {
       "category": "Money Talk",
       "stories": [
         {
-          "headline": "BP waves goodbye to the North Sea",
-          "summary": "After six decades of drilling off the British coast, BP is selling its remaining North Sea operations to Serica Energy in a tidy $3.6 billion deal expected to wrap up next year. It marks a massive turning point for Britain’s domestic energy strategy and leaves everyone arguing over what the future of oil and gas actually looks like on the island."
+          "headline": "Nvidia gives back all its Jensen Huang comeback gains",
+          "summary": "Nvidia shares dipped 3.1% to hit their lowest close since May 2025, completely wiping out the stock market rally that happened when the company announced Jensen Huang was returning as CEO. It turns out even tech royalty isn't immune to gravity when the broader market starts sweating over chip valuations."
         },
         {
-          "headline": "Virgin Media’s £2 billion broadband merger gets blocked",
-          "summary": "The UK’s competition watchdog slammed the brakes on a massive £2bn deal that would have let Virgin owners snap up Netomnia, the country’s fourth-largest broadband operator. Regulators decided the mashup would likely leave customers facing higher prices and worse service, so BT's Openreach gets to keep breathing easy for now."
+          "headline": "The UK motor finance compensation scheme is a total ghost town",
+          "summary": "The UK's Financial Conduct Authority has completely abandoned its massive £9.1 billion car finance compensation scheme after hitting a wall of data calculation errors and impending legal challenges. Roughly 19 million consumer complaints are now hanging in limbo, leaving drivers wondering if they'll ever see that average £829 payout."
         },
         {
-          "headline": "Meta takes a global digital nap",
-          "summary": "Instagram, Facebook, and WhatsApp all suffered a widespread outage that scrambled feeds and blocked photo sharing before Meta managed to hit the metaphorical reset button and apologize. It's a rude awakening for how fragile our daily scroll-sessions really are when Big Tech stumbles."
+          "headline": "AstraZeneca drops $11.2 billion on an obesity drugmaker",
+          "summary": "The UK pharmaceutical giant is doubling down on the weight-loss and rare disease boom by buying out US biotech firm Rhythm Pharmaceuticals. Rhythm has developed a drug for patients dealing with rare conditions that cause \"insatiable hunger,\" giving AstraZeneca a massive new weapon in the pharma blockbuster wars."
+        },
+        {
+          "headline": "Britain's wage growth hits a brick wall",
+          "summary": "UK wage growth slowed down to 3.4% in the three months to October, meaning pay raises are officially failing to outpace price rises for the first time in over three years. Combined with rising unemployment, it’s shaping up to be a pretty grim winter for consumer wallets across the pond."
         }
       ]
     },
@@ -22,16 +26,16 @@
       "category": "World Lore",
       "stories": [
         {
-          "headline": "China hit by a harsh earthquake in freezing weather",
-          "summary": "A strong earthquake struck northwestern China, killing at least 62 people as rescue crews desperately sifted through rubble in sub-zero temperatures. Beyond the immediate tragedy, it's a grim reminder of how infrastructure and geography can turn a natural hazard into an absolute humanitarian nightmare almost overnight. Most people miss the sheer logistical nightmare of coordinating heavy rescue gear in frozen, remote terrain."
+          "headline": "Putin floats peace talks at the G20 while Europe rolls its eyes",
+          "summary": "Russian President Vladimir Putin beamed into the G20 summit via a rare video address to declare that Moscow is totally open to peace with Ukraine. Most European leaders immediately called it a performative PR stunt, missing the underlying reality: Putin is trying to shape global optics and fracture Western resolve just as winter sets in."
         },
         {
-          "headline": "The Trump administration says globalism is officially dead",
-          "summary": "Heading into the G20 summit, the White House has laid down a hardline \"America First\" agenda—ironically hosted right at the president's own golf course. It’s a loud signal that traditional multilateral diplomacy is taking a backseat to bilateral muscle-flexing. What most people miss is how quickly international trade rules are being rewritten in real-time while traditional diplomats just watch from the sidelines."
+          "headline": "Australia's biggest grocer gets hit by a brutal cyberattack",
+          "summary": "Woolworths stores across Australia are dealing with desperately empty shelves and completely paralyzed online shopping after a massive cyberattack gutted their logistics and data systems. What most people miss in these attacks isn't just the stolen data, but how fragile our physical food supply chains are when the software running the warehouses suddenly goes dark."
         },
         {
-          "headline": "Mysterious bombings shake Rome's working-class neighborhoods",
-          "summary": "A wave of homemade pipe bombs has exploded across Rome, sparking frantic fears of an escalating turf war among local criminal syndicates. While the headlines focus on the bangs, the deeper story is how economic decay in neglected neighborhoods is breeding a fresh generation of homegrown organized crime. Most people miss the connection between ordinary neighborhood poverty and the sudden resurgence of heavy-duty street violence."
+          "headline": "Brazil mourns Chief Raoni, the eternal guardian of the Amazon",
+          "summary": "Chief Raoni Metuktire has passed away at the age of 94, leaving behind a legacy as the definitive global voice for Indigenous rights and Amazon rainforest protection. While he rubbed shoulders with everyone from international filmmakers to rock stars like Sting, his real victory was keeping corporate and political bulldozers at bay for decades against insurmountable odds."
         }
       ]
     },
@@ -39,16 +43,16 @@
       "category": "Back Home",
       "stories": [
         {
-          "headline": "Tragic mine explosion traps dozens in West Bengal",
-          "summary": "A devastating explosion at the Chinakuri coal mine in Asansol has left at least two workers dead and more than 50 feared trapped underground as rescue teams battle lethal toxic gas. It's a heartbreaking disaster that once again exposes the perilous reality of underground mining operations in the region."
+          "headline": "Sri Lanka ruins India's day with a brutal ODI chase",
+          "summary": "Sri Lanka casually hunted down a massive target of 341 in the first ODI in Visakhapatnam with absolute ease, serving up a massive wake-up call to the Indian camp. Even with a vintage \"RoKo\" (Rohit-Kohli) show on display, the bowling attack completely crumbled."
         },
         {
-          "headline": "Supreme Court steps into a massive ₹1 lakh crore inheritance feud",
-          "summary": "After formal mediation with a former Supreme Court judge completely broke down, the Supreme Court has proposed naming a former Chief Justice as the sole arbitrator to settle the gargantuan Kalyani family fortune. It’s a high-stakes corporate and family drama involving an eye-watering sum of money that’s dragging India’s legal heavyweights into the fray."
+          "headline": "Rescue teams race against time in the Bengal mine disaster",
+          "summary": "Rescuers in West Bengal have finally covered nearly half the distance to reach 57 workers trapped deep underground following a severe mine explosion. Despite setbacks including injuries to five rescue personnel, teams have successfully restored ventilation up to Level 27, keeping hope alive for those stuck below."
         },
         {
-          "headline": "OmniActive pivots from eye health to holistic wellness",
-          "summary": "Known originally for extracting botanical ingredients for vision care, OmniActive is aggressively expanding its portfolio into trendy consumer health categories like cognitive enhancement, stress relief, and sleep management. It's a smart corporate pivot trying to cash in on the booming wellness economy."
+          "headline": "Pakistan police station blast leaves casualties in Sindh",
+          "summary": "A sudden explosion outside the Akri police station in Pakistan's Khairpur district killed two people and injured eight others during the early morning hours. Authorities are currently investigating the cause of the blast as local security forces lock down the area."
         }
       ]
     },
@@ -56,16 +60,16 @@
       "category": "Tech Tea",
       "stories": [
         {
-          "headline": "GTA 6 casts a massive shadow over the entire gaming world",
-          "summary": "Rockstar’s colossal release has completely dominated the pop-culture conversation, even forcing Microsoft to walk back bizarre automated profanity suspensions given to players unlocking a cheekily-named in-game achievement. To top it off, French electronic icons Justice scored a massive career win by crafting the game's soundtrack—reportedly writing more music for the title than the rest of their entire discography combined."
+          "headline": "Oracle brushes off the AI bears with a fully funded war chest",
+          "summary": "Oracle confirmed that Microsoft walked away from a massive cloud computing contract, but claimed it immediately and profitably flipped those abandoned GPUs to other buyers. Oracle insists it is \"fully funded\" through 2030 to build out its infrastructure, even if the gap between capital spending and actual revenue still makes skeptics nervous."
         },
         {
-          "headline": "Apple is planning a massive twenty-year iPhone anniversary bash",
-          "summary": "Tech watchers are bracing for a blockbuster 2027 from Apple, which is reportedly prepping a barrage of new devices including long-rumored smart glasses and a stacked lineup of new iPhones. If the rumors hold true, it’s shaping up to be Cupertino's busiest product blitz in years."
+          "headline": "Kodiak AI officially launches driverless big rigs on public highways",
+          "summary": "Forget test drivers—Kodiak has officially pulled the human safety operator out of its long-haul semi-trucks, launching daily driverless freight runs for IKEA between Dallas and Houston. It’s a massive milestone for autonomous trucking, quietly proving that highway automation is moving from sci-fi pitch decks to actual logistics reality."
         },
         {
-          "headline": "An undercover DC startup helps crack international chip smuggling",
-          "summary": "A nimble, 60-person Washington outfit helped blow the lid off a major illegal chip-smuggling pipeline, with leadership warning that the scale of high-tech contraband flowing to restricted markets is way bigger than the public realizes. It’s a fascinating look at the clandestine spy-versus-spy tech logistics operating right under our noses."
+          "headline": "Fujifilm has to beg photographers to stop \"vibe-coding\" their cameras",
+          "summary": "As AI-assisted coding tools make custom software modifications stupidly easy, a viral trend of installing homemade \"vibe-coded\" firmware onto cameras has exploded. Fujifilm had to publicly step in this week to warn users that hacking your camera's internal specs with internet code is a great way to brick an expensive piece of hardware."
         }
       ]
     },
@@ -73,12 +77,12 @@
       "category": "Human Insights",
       "stories": [
         {
-          "headline": "The two kinds of pleasure—and why one actually lasts",
-          "summary": "Coming out of a post-college haze of fleeting, impulsive fun, psychological insights show there's a massive difference between hedonic pleasure (the quick hits of dopamine that fade instantly) and eudaimonic pleasure (deep satisfaction built on purpose and growth). If you want a life that feels good looking back, you have to stop chasing instant distraction and start investing in the stuff that compounds over time."
+          "headline": "Parakeets are staging a hostile, green takeover of Europe",
+          "summary": "If you walk through the parks of London or Cologne, you won't just hear birds—you'll hear a deafening, emerald-green army of ring-necked parakeets. These tropical escapees have successfully conquered Northern European winters by simply out-competing local wildlife and thriving off urban bird feeders, proving that nature is far more adaptable (and loud) than we give it credit for."
         },
         {
-          "headline": "Why chaotic European parakeets are taking over the skies",
-          "summary": "If you've walked through London or Cologne lately, you've definitely heard the deafening, emerald-green ring-necked parakeets screaming from the treetops. It's a wild masterclass in biological adaptability: these exotic birds escaped captivity, figured out how to thrive in cold European winters, and are now out-competing local wildlife just by being louder, tougher, and better adapted to urban life than anyone expected."
+          "headline": "Juno's deep dive reveals Jupiter's moons might be more interesting than we thought",
+          "summary": "New data from NASA's Juno spacecraft is giving scientists a much clearer picture of what's hiding beneath the icy crusts of Jupiter's moons, Europa and Ganymede. The takeaway isn't just that these worlds look cool; it's that the building blocks for extraterrestrial environments might be chilling in our own cosmic backyard, waiting for us to figure out how to drill through miles of ice."
         }
       ]
     },
@@ -86,16 +90,16 @@
       "category": "AI",
       "stories": [
         {
-          "headline": "Anthropic users say AI safety matters more than flashy features",
-          "summary": "When Anthropic surveyed nearly half a million Claude users about how AI is reshaping their lives, the number one request wasn't faster speeds or cooler tricks—it was robust safety. It’s a reality check for tech execs rushing to ship products: users actually want guardrails they can trust."
+          "headline": "OpenAI pitches Washington on a brand new federal AI agency",
+          "summary": "Sam Altman and Greg Brockman rolled up to Capitol Hill to pitch the Trump administration and Congress on creating a dedicated federal AI agency that would work hand-in-hand with an international counterpart. It's a massive power play: OpenAI is essentially asking the government to build a regulatory body tailored to help manage (and cement) the industry giants currently dominating the space."
         },
         {
-          "headline": "Can a simple game of Tetris block AI cyberattacks?",
-          "summary": "In a wonderfully bizarre twist of cybersecurity research, scientists found that firing up puzzle games like Tetris can somehow help distract and hinder automated AI-driven cyberattacks. It sounds like a joke, but it highlights how quirky, unexpected behavioral patterns can throw off machine-learning models built to predict human systems."
+          "headline": "Perplexity hits a massive $35 billion valuation with Nvidia's backing",
+          "summary": "AI search startup Perplexity just secured a massive valuation boost alongside an investment from Nvidia, proving its aggressive pivot into enterprise AI is paying off. While everyone else is arguing about consumer chatbots, Perplexity is quietly locking down the corporate backend search market."
         },
         {
-          "headline": "AI influencers are trading in weird Viking tropes",
-          "summary": "Social media algorithms are currently getting flooded with hyper-stylized AI-generated videos of Viking aesthetics—and researchers point out they aren't just random aesthetic slop. These clips are increasingly echoing far-right political imagery, showing how generative tools are quietly being weaponized to shape digital subcultures."
+          "headline": "OpenAI's \"Skydive\" wants you to ditch your keyboard and talk to your computer",
+          "summary": "OpenAI is rolling out Skydive, a high-speed voice-controlled interface designed to let you boss your computer around entirely through speech. If it actually works without making you want to throw your laptop out the window, it could fundamentally change how we interact with software every day."
         }
       ]
     }
