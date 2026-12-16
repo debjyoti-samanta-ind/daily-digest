@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-15T12:00:53.732739+00:00",
+  "generated_at": "2026-12-16T12:00:48.530958+00:00",
   "sections": [
     {
       "category": "Money Talk",
       "stories": [
         {
-          "headline": "Nvidia gives back all its Jensen Huang comeback gains",
-          "summary": "Nvidia shares dipped 3.1% to hit their lowest close since May 2025, completely wiping out the stock market rally that happened when the company announced Jensen Huang was returning as CEO. It turns out even tech royalty isn't immune to gravity when the broader market starts sweating over chip valuations."
+          "headline": "Nvidia boss Jensen Huang’s personal drama deepens",
+          "summary": "Nvidia CEO Jensen Huang is facing more awkward headlines after sources revealed he disclosed affairs with additional foreign nationals, including women from Slovenia and Taiwan. While it’s pure boardroom soap opera, it's raising serious governance questions about the stability and leadership of the world's most valuable AI chip company."
         },
         {
-          "headline": "The UK motor finance compensation scheme is a total ghost town",
-          "summary": "The UK's Financial Conduct Authority has completely abandoned its massive £9.1 billion car finance compensation scheme after hitting a wall of data calculation errors and impending legal challenges. Roughly 19 million consumer complaints are now hanging in limbo, leaving drivers wondering if they'll ever see that average £829 payout."
+          "headline": "UK inflation is stuck at 3.6%",
+          "summary": "British inflation stubbornly held at 3.6% as cheaper fuel prices at the pump managed to offset rising costs for food and clothing. Markets are now pricing in a heavy 75% chance that the Bank of England will pull the trigger on a rate hike tomorrow to keep things from boiling over."
         },
         {
-          "headline": "AstraZeneca drops $11.2 billion on an obesity drugmaker",
-          "summary": "The UK pharmaceutical giant is doubling down on the weight-loss and rare disease boom by buying out US biotech firm Rhythm Pharmaceuticals. Rhythm has developed a drug for patients dealing with rare conditions that cause \"insatiable hunger,\" giving AstraZeneca a massive new weapon in the pharma blockbuster wars."
+          "headline": "The high street retail group behind The Range and Wilko gets hacked",
+          "summary": "The parent company of several major high street retailers warned customers that an unauthorized third party successfully accessed its systems and customer data. It's a frustrating reminder that your favorite discount store is just as vulnerable to cyber breaches as a massive tech conglomerate."
         },
         {
-          "headline": "Britain's wage growth hits a brick wall",
-          "summary": "UK wage growth slowed down to 3.4% in the three months to October, meaning pay raises are officially failing to outpace price rises for the first time in over three years. Combined with rising unemployment, it’s shaping up to be a pretty grim winter for consumer wallets across the pond."
+          "headline": "Holiday bonuses are shrinking this year",
+          "summary": "If you were hoping for a fat cash envelope this Christmas, temper your expectations because data from Glassdoor shows employers are tightening their belts. A softening labor market has made corporations far less generous with holiday payouts and gift cards."
         }
       ]
     },
@@ -26,16 +26,16 @@
       "category": "World Lore",
       "stories": [
         {
-          "headline": "Putin floats peace talks at the G20 while Europe rolls its eyes",
-          "summary": "Russian President Vladimir Putin beamed into the G20 summit via a rare video address to declare that Moscow is totally open to peace with Ukraine. Most European leaders immediately called it a performative PR stunt, missing the underlying reality: Putin is trying to shape global optics and fracture Western resolve just as winter sets in."
+          "headline": "Russia and Ukraine swap 500 prisoners each",
+          "summary": "Moscow and Kyiv just completed a massive exchange of 500 prisoners of war on each side, marking the first major phase of what's set to be the largest captive swap of the nearly five-year war. While it's a rare humanitarian breakthrough, most people are missing how fragile these negotiations are and how far apart both nations remain on actual peace terms."
         },
         {
-          "headline": "Australia's biggest grocer gets hit by a brutal cyberattack",
-          "summary": "Woolworths stores across Australia are dealing with desperately empty shelves and completely paralyzed online shopping after a massive cyberattack gutted their logistics and data systems. What most people miss in these attacks isn't just the stolen data, but how fragile our physical food supply chains are when the software running the warehouses suddenly goes dark."
+          "headline": "Israel’s new Prime Minister Eizenkot shakes up the region",
+          "summary": "Israel’s newly elected government under PM Eisenkot is sparking a complex mix of hope and deep regional anxiety across the Middle East. Neighboring nations like Lebanon and Syria are scrambling to gauge what it means for them, while Saudi Arabia faces mounting U.S. pressure to finally normalize ties. The hidden story here is how quickly diplomatic pressure can reshape alliances when a new face steps into power."
         },
         {
-          "headline": "Brazil mourns Chief Raoni, the eternal guardian of the Amazon",
-          "summary": "Chief Raoni Metuktire has passed away at the age of 94, leaving behind a legacy as the definitive global voice for Indigenous rights and Amazon rainforest protection. While he rubbed shoulders with everyone from international filmmakers to rock stars like Sting, his real victory was keeping corporate and political bulldozers at bay for decades against insurmountable odds."
+          "headline": "France’s far-right finally gets a serious free-market challenger",
+          "summary": "David Lisnard has suddenly emerged as the fresh, free-market hope capable of blocking Marine Le Pen’s relentless rise in France. While the media loves framing French politics as a simple left-versus-right cage match, Lisnard represents a shrewd center-right pivot that could completely alter the electoral math."
         }
       ]
     },
@@ -43,16 +43,16 @@
       "category": "Back Home",
       "stories": [
         {
-          "headline": "Sri Lanka ruins India's day with a brutal ODI chase",
-          "summary": "Sri Lanka casually hunted down a massive target of 341 in the first ODI in Visakhapatnam with absolute ease, serving up a massive wake-up call to the Indian camp. Even with a vintage \"RoKo\" (Rohit-Kohli) show on display, the bowling attack completely crumbled."
+          "headline": "IPL 2027 mini-auction shatters records with a ₹28 crore bid",
+          "summary": "The Indian Premier League auction madness is back, with Matheesha Pathirana fetching an all-time record ₹28 crore from the Mumbai Indians, while Siddharth Joon became the most expensive uncapped player ever at ₹19.75 crore. It's absolute proof that cricket franchises are willing to empty entire vaults for elite bowling talent."
         },
         {
-          "headline": "Rescue teams race against time in the Bengal mine disaster",
-          "summary": "Rescuers in West Bengal have finally covered nearly half the distance to reach 57 workers trapped deep underground following a severe mine explosion. Despite setbacks including injuries to five rescue personnel, teams have successfully restored ventilation up to Level 27, keeping hope alive for those stuck below."
+          "headline": "Training one lakh women in AI and cybersecurity",
+          "summary": "Women in Cloud and Veeam Software have launched a massive three-year public-private initiative called WICxSaksham to skill up 100,000 women and graduates. It’s a pragmatic push to bridge the massive talent gap in high-paying tech sectors rather than just talking about diversity goals."
         },
         {
-          "headline": "Pakistan police station blast leaves casualties in Sindh",
-          "summary": "A sudden explosion outside the Akri police station in Pakistan's Khairpur district killed two people and injured eight others during the early morning hours. Authorities are currently investigating the cause of the blast as local security forces lock down the area."
+          "headline": "Kerala’s excise department cracks down ahead of New Year",
+          "summary": "State officials are tightening night vehicle checks and running joint police inspections across Kollam to choke off narcotics smuggling ahead of the Christmas and New Year rush. It's the annual high-stakes cat-and-mouse game between authorities and bootleggers."
         }
       ]
     },
@@ -60,16 +60,16 @@
       "category": "Tech Tea",
       "stories": [
         {
-          "headline": "Oracle brushes off the AI bears with a fully funded war chest",
-          "summary": "Oracle confirmed that Microsoft walked away from a massive cloud computing contract, but claimed it immediately and profitably flipped those abandoned GPUs to other buyers. Oracle insists it is \"fully funded\" through 2030 to build out its infrastructure, even if the gap between capital spending and actual revenue still makes skeptics nervous."
+          "headline": "The New York Times strikes an AI content deal with Google",
+          "summary": "The Gray Lady has officially signed a multiyear licensing agreement allowing Google to train its AI models on NYT articles and serve up summaries across its search products. It's a massive shift from publishers suing tech giants to aggressively cashing in on them."
         },
         {
-          "headline": "Kodiak AI officially launches driverless big rigs on public highways",
-          "summary": "Forget test drivers—Kodiak has officially pulled the human safety operator out of its long-haul semi-trucks, launching daily driverless freight runs for IKEA between Dallas and Houston. It’s a massive milestone for autonomous trucking, quietly proving that highway automation is moving from sci-fi pitch decks to actual logistics reality."
+          "headline": "Gemini’s computer-use feature goes free on Mac",
+          "summary": "Google is letting users run Gemini in the background on macOS to handle tedious, repetitive tasks with a live preview right in your chat window. It’s a huge leap toward practical, everyday AI automation that doesn't require a computer science degree to set up."
         },
         {
-          "headline": "Fujifilm has to beg photographers to stop \"vibe-coding\" their cameras",
-          "summary": "As AI-assisted coding tools make custom software modifications stupidly easy, a viral trend of installing homemade \"vibe-coded\" firmware onto cameras has exploded. Fujifilm had to publicly step in this week to warn users that hacking your camera's internal specs with internet code is a great way to brick an expensive piece of hardware."
+          "headline": "GTA VI gets its very first PS5 discount",
+          "summary": "If you are somehow the last person on Earth with a PlayStation 5 who hasn't bought *Grand Theft Auto VI*, retail site Woot is offering digital codes of the standard edition on sale for the first time. It's a tiny blip of relief for your wallet in a gaming market that almost never drops prices."
         }
       ]
     },
@@ -77,12 +77,12 @@
       "category": "Human Insights",
       "stories": [
         {
-          "headline": "Parakeets are staging a hostile, green takeover of Europe",
-          "summary": "If you walk through the parks of London or Cologne, you won't just hear birds—you'll hear a deafening, emerald-green army of ring-necked parakeets. These tropical escapees have successfully conquered Northern European winters by simply out-competing local wildlife and thriving off urban bird feeders, proving that nature is far more adaptable (and loud) than we give it credit for."
+          "headline": "How interoception dictates your mental health",
+          "summary": "Ever wonder why some days you feel entirely at home in your body, while others make you want to crawl out of your skin? It comes down to interoception—your brain's ability to read internal physical sensations like your heartbeat, gut tension, and breathing. Tuning into these signals without judgment is quietly becoming the foundational secret to emotional regulation and well-being."
         },
         {
-          "headline": "Juno's deep dive reveals Jupiter's moons might be more interesting than we thought",
-          "summary": "New data from NASA's Juno spacecraft is giving scientists a much clearer picture of what's hiding beneath the icy crusts of Jupiter's moons, Europa and Ganymede. The takeaway isn't just that these worlds look cool; it's that the building blocks for extraterrestrial environments might be chilling in our own cosmic backyard, waiting for us to figure out how to drill through miles of ice."
+          "headline": "The silent cost of crowding low-Earth orbit",
+          "summary": "As 2026 winds down, we have over 17,000 tracked objects swirling around us in space—dominated heavily by over 11,000 active Starlink satellites and thousands of pieces of dead junk. The real insight here isn't just that space is getting crowded; it's that our reliance on orbital infrastructure is outpacing any sustainable cleanup plan we have in place."
         }
       ]
     },
@@ -90,16 +90,16 @@
       "category": "AI",
       "stories": [
         {
-          "headline": "OpenAI pitches Washington on a brand new federal AI agency",
-          "summary": "Sam Altman and Greg Brockman rolled up to Capitol Hill to pitch the Trump administration and Congress on creating a dedicated federal AI agency that would work hand-in-hand with an international counterpart. It's a massive power play: OpenAI is essentially asking the government to build a regulatory body tailored to help manage (and cement) the industry giants currently dominating the space."
+          "headline": "Allstate confirms a massive outage was caused by AI cyberattacks",
+          "summary": "Insurance giant Allstate finally admitted that a recent widespread tech blackout was the result of sophisticated, AI-driven cyberattacks. It's a sobering wake-up call that enterprise security is fighting automated threats operating at a speed human defenders simply can't match manually."
         },
         {
-          "headline": "Perplexity hits a massive $35 billion valuation with Nvidia's backing",
-          "summary": "AI search startup Perplexity just secured a massive valuation boost alongside an investment from Nvidia, proving its aggressive pivot into enterprise AI is paying off. While everyone else is arguing about consumer chatbots, Perplexity is quietly locking down the corporate backend search market."
+          "headline": "Goodfire scores a $2.1B valuation to audit OpenAI",
+          "summary": "AI safety startup Goodfire just raised $200 million at a valuation of over $2 billion. Having been hired by OpenAI to help decode and control their massive models, their massive valuation proves that figuring out *how* AI thinks is now a multi-billion-dollar insurance policy for the industry."
         },
         {
-          "headline": "OpenAI's \"Skydive\" wants you to ditch your keyboard and talk to your computer",
-          "summary": "OpenAI is rolling out Skydive, a high-speed voice-controlled interface designed to let you boss your computer around entirely through speech. If it actually works without making you want to throw your laptop out the window, it could fundamentally change how we interact with software every day."
+          "headline": "Nvidia drops its first open-weight decision model",
+          "summary": "While its CEO makes tabloid headlines, Nvidia's engineering team is keeping busy by shipping its very first open-weight decision model to rival the competition. It's a clear sign that Nvidia wants to dominate not just the hardware chips powering the AI boom, but the open-source software brains running on top of them."
         }
       ]
     }
